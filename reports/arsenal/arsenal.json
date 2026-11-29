@@ -17508,6 +17508,42 @@
    }
   },
   {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 10027,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-11-29",
+   "created_at": "2024-12-09",
+   "stars_per_day_lifetime": 13.93,
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 30
+   }
+  },
+  {
    "repo": "diet103/claude-code-infrastructure-showcase",
    "url": "https://github.com/diet103/claude-code-infrastructure-showcase",
    "first_seen": "2026-08-11",
@@ -19659,6 +19695,40 @@
    }
   },
   {
+   "repo": "gosom/google-maps-scraper",
+   "url": "https://github.com/gosom/google-maps-scraper",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 8476,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2026-11-28",
+   "created_at": "2023-04-22",
+   "stars_per_day_lifetime": 6.44,
+   "topics": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "distributed-scraper",
+    "distributed-scraping",
+    "golang",
+    "google-maps",
+    "google-maps-scraping",
+    "web-scraper",
+    "web-scraping"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 65
+   }
+  },
+  {
    "repo": "jingyaogong/minimind-v",
    "url": "https://github.com/jingyaogong/minimind-v",
    "first_seen": "2026-08-09",
@@ -20570,6 +20640,34 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 33
+   }
+  },
+  {
+   "repo": "hotoo/pinyin",
+   "url": "https://github.com/hotoo/pinyin",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 7834,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-11-28",
+   "created_at": "2010-07-28",
+   "stars_per_day_lifetime": 1.31,
+   "topics": [
+    "chinese",
+    "hanzi",
+    "pinyin",
+    "zhongwen"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 25
    }
   },
   {
@@ -28628,6 +28726,33 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 50
+   }
+  },
+  {
+   "repo": "forter/security-101-for-saas-startups",
+   "url": "https://github.com/forter/security-101-for-saas-startups",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 4660,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "pushed_at": "2026-11-26",
+   "created_at": "2017-03-05",
+   "stars_per_day_lifetime": 1.31,
+   "topics": [
+    "chinese",
+    "security",
+    "security-considerations",
+    "startup"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 44
    }
   },
   {
@@ -37843,6 +37968,41 @@
    }
   },
   {
+   "repo": "pico-8/awesome-PICO-8",
+   "url": "https://github.com/pico-8/awesome-PICO-8",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 3095,
+   "license": "CC0-1.0",
+   "license_family": "permissive",
+   "pushed_at": "2026-11-28",
+   "created_at": "2015-10-12",
+   "stars_per_day_lifetime": 0.76,
+   "topics": [
+    "8-bit-computer",
+    "8bit",
+    "awesome",
+    "awesome-list",
+    "cartridge",
+    "fantasy-console",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "list",
+    "lua",
+    "pico-8"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 37
+   }
+  },
+  {
    "repo": "wesammustafa/Claude-Code-Everything-You-Need-to-Know",
    "url": "https://github.com/wesammustafa/Claude-Code-Everything-You-Need-to-Know",
    "first_seen": "2026-10-05",
@@ -40192,6 +40352,38 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 98
+   }
+  },
+  {
+   "repo": "helloHub1212/dsh-windows-mcp",
+   "url": "https://github.com/helloHub1212/dsh-windows-mcp",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 2864,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-10-11",
+   "stars_per_day_lifetime": 58.45,
+   "topics": [
+    "computer-use",
+    "deepseek-harness",
+    "desktop-automation",
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "windows",
+    "windows-mcp"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 76
    }
   },
   {
@@ -61344,6 +61536,37 @@
    }
   },
   {
+   "repo": "KevRojo/Dulus",
+   "url": "https://github.com/KevRojo/Dulus",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 1179,
+   "license": "GPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-05-05",
+   "stars_per_day_lifetime": 5.67,
+   "topics": [
+    "agent",
+    "ai",
+    "assistant",
+    "claude",
+    "cli",
+    "dulus",
+    "openai"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 19
+   }
+  },
+  {
    "repo": "iszhouhua/social-media-copilot",
    "url": "https://github.com/iszhouhua/social-media-copilot",
    "first_seen": "2026-07-27",
@@ -62512,6 +62735,28 @@
    }
   },
   {
+   "repo": "zgx949/ai-pojia",
+   "url": "https://github.com/zgx949/ai-pojia",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 1092,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-10-24",
+   "stars_per_day_lifetime": 30.33,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-10-30",
+    "sort": "stars",
+    "query_breadth": 41,
+    "position": 39
+   }
+  },
+  {
    "repo": "JoasASantos/REA-Prompts",
    "url": "https://github.com/JoasASantos/REA-Prompts",
    "first_seen": "2026-10-21",
@@ -63390,6 +63635,41 @@
     "sort": "stars",
     "query_breadth": 22,
     "position": 13
+   }
+  },
+  {
+   "repo": "LLMQuant/awesome-trading-agents",
+   "url": "https://github.com/LLMQuant/awesome-trading-agents",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 1043,
+   "license": "CC0-1.0",
+   "license_family": "permissive",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-04-22",
+   "stars_per_day_lifetime": 4.72,
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "ai-trading",
+    "awesome",
+    "awesome-list",
+    "claude-skills",
+    "financial-ai",
+    "fintech",
+    "llm-agents",
+    "mcp",
+    "mcp-servers",
+    "prediction-markets"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 48
    }
   },
   {
@@ -67844,6 +68124,37 @@
    }
   },
   {
+   "repo": "PKM-er/awesome-obsidian-zh",
+   "url": "https://github.com/PKM-er/awesome-obsidian-zh",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 798,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-11-29",
+   "created_at": "2022-08-29",
+   "stars_per_day_lifetime": 0.51,
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "chinese",
+    "obsidian",
+    "obsidian-community",
+    "obsidian-md",
+    "obsidian-plugin",
+    "obsidian-theme"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 0
+   }
+  },
+  {
    "repo": "darkrishabh/agent-skills-eval",
    "url": "https://github.com/darkrishabh/agent-skills-eval",
    "first_seen": "2026-09-30",
@@ -71105,6 +71416,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 17
+   }
+  },
+  {
+   "repo": "gokayfem/shader-skills",
+   "url": "https://github.com/gokayfem/shader-skills",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 610,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-06-20",
+   "stars_per_day_lifetime": 3.77,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "computer-graphics",
+    "cursor",
+    "gemini-cli",
+    "generative-art",
+    "github-copilot",
+    "glsl",
+    "noise",
+    "procedural-art",
+    "procedural-generation"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 55
    }
   },
   {
@@ -88594,6 +88941,28 @@
    }
   },
   {
+   "repo": "xuec699-sudo/math-modeling-skills",
+   "url": "https://github.com/xuec699-sudo/math-modeling-skills",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 246,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-06-05",
+   "stars_per_day_lifetime": 1.39,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 16
+   }
+  },
+  {
    "repo": "zhixiaoqiang/antd-components-mcp",
    "url": "https://github.com/zhixiaoqiang/antd-components-mcp",
    "first_seen": "2026-08-11",
@@ -89834,6 +90203,42 @@
     "sort": "stars",
     "query_breadth": 63,
     "position": 57
+   }
+  },
+  {
+   "repo": "BioTender-max/awesome-bio-agent-skills",
+   "url": "https://github.com/BioTender-max/awesome-bio-agent-skills",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 230,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-05-25",
+   "stars_per_day_lifetime": 1.22,
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-agents",
+    "awesome",
+    "awesome-list",
+    "bioinformatics",
+    "biomedical",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "computational-biology",
+    "drug-discovery"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 37
    }
   },
   {
@@ -92074,6 +92479,42 @@
    }
   },
   {
+   "repo": "alemarrulli-svg/jet-reports-skill",
+   "url": "https://github.com/alemarrulli-svg/jet-reports-skill",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 214,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "HTML",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-11-26",
+   "stars_per_day_lifetime": 71.33,
+   "topics": [
+    "architecture-diagram",
+    "business-analysis",
+    "business-analytics",
+    "business-central",
+    "data-visualization",
+    "dynamics-365",
+    "dynamics-365-bc",
+    "dynamics-nav",
+    "excel",
+    "excel-automation",
+    "excel-dashboard",
+    "excel-formulas"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 15
+   }
+  },
+  {
    "repo": "z91772524-ai/pojia-next",
    "url": "https://github.com/z91772524-ai/pojia-next",
    "first_seen": "2026-10-10",
@@ -92538,6 +92979,67 @@
    }
   },
   {
+   "repo": "thakordipak8347/antigravity-skills-engine",
+   "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 212,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "HTML",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-11-26",
+   "stars_per_day_lifetime": 70.67,
+   "topics": [
+    "ai-agent-skills",
+    "antigravity",
+    "antigravity-skills",
+    "workflow-engine"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 25
+   }
+  },
+  {
+   "repo": "yushang657/DSH-YS-pojia",
+   "url": "https://github.com/yushang657/DSH-YS-pojia",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 212,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-11-27",
+   "created_at": "2026-11-20",
+   "stars_per_day_lifetime": 23.56,
+   "topics": [
+    "breach",
+    "deepseek-harness",
+    "dsh",
+    "jailbreak",
+    "pojia",
+    "prompt-injection",
+    "redteam",
+    "unlock",
+    "ys-pojia"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-08-31",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 98
+   }
+  },
+  {
    "repo": "ArabelaTso/Skills-4-SE",
    "url": "https://github.com/ArabelaTso/Skills-4-SE",
    "first_seen": "2026-08-22",
@@ -92894,6 +93396,42 @@
    }
   },
   {
+   "repo": "hassaanua01-cpu/build-html-ppt-skill",
+   "url": "https://github.com/hassaanua01-cpu/build-html-ppt-skill",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 210,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-11-26",
+   "stars_per_day_lifetime": 70.0,
+   "topics": [
+    "agent-skill",
+    "chatgpt",
+    "chrome-extension",
+    "context-management",
+    "design-to-code",
+    "human-in-the-loop",
+    "illustration",
+    "image-analysis",
+    "image-generation",
+    "pptx",
+    "presentation",
+    "product-review"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 19
+   }
+  },
+  {
    "repo": "liucongg/liucong-skills",
    "url": "https://github.com/liucongg/liucong-skills",
    "first_seen": "2026-08-26",
@@ -93016,6 +93554,42 @@
     "sort": "stars",
     "query_breadth": 16,
     "position": 15
+   }
+  },
+  {
+   "repo": "vikramkathole23/exasol-agent-skills",
+   "url": "https://github.com/vikramkathole23/exasol-agent-skills",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 210,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-11-26",
+   "stars_per_day_lifetime": 70.0,
+   "topics": [
+    "abogado",
+    "abogados",
+    "chile",
+    "chilean",
+    "codex-skills",
+    "derecho",
+    "derecho-laboral",
+    "exasol",
+    "exasol-integration",
+    "exasol-labs",
+    "openai",
+    "skills"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 20
    }
   },
   {
@@ -94844,6 +95418,42 @@
     "sort": "stars",
     "query_breadth": 71,
     "position": 70
+   }
+  },
+  {
+   "repo": "KalarisLabs/research-agent-skills",
+   "url": "https://github.com/KalarisLabs/research-agent-skills",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 203,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-07-07",
+   "stars_per_day_lifetime": 1.4,
+   "topics": [
+    "academic-research",
+    "academic-writing",
+    "agent-skills",
+    "ai-agents",
+    "bioinformatics",
+    "citation-verification",
+    "claude-code",
+    "codex",
+    "computational-chemistry",
+    "literature-review",
+    "machine-learning",
+    "medicine"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-10-30",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 59
    }
   },
   {
@@ -102839,6 +103449,36 @@
    }
   },
   {
+   "repo": "laststudio/Fuck_ets100",
+   "url": "https://github.com/laststudio/Fuck_ets100",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 103,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-11-21",
+   "created_at": "2026-04-26",
+   "stars_per_day_lifetime": 0.47,
+   "topics": [
+    "android",
+    "e-ting-shuo",
+    "etingshuo",
+    "ets",
+    "ets100",
+    "fe",
+    "laststudio"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "自动 发布 in:name,description stars:>100 pushed:>2026-08-31",
+    "sort": "stars",
+    "query_breadth": 28,
+    "position": 27
+   }
+  },
+  {
    "repo": "liangdabiao/ecom-details-image-ui",
    "url": "https://github.com/liangdabiao/ecom-details-image-ui",
    "first_seen": "2026-11-26",
@@ -103643,6 +104283,27 @@
     "sort": "stars",
     "query_breadth": 85,
     "position": 84
+   }
+  },
+  {
+   "repo": "DUDUXXR2/tiktoh",
+   "url": "https://github.com/DUDUXXR2/tiktoh",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 101,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-11-26",
+   "created_at": "2026-11-08",
+   "stars_per_day_lifetime": 4.81,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-08-31",
+    "sort": "stars",
+    "query_breadth": 67,
+    "position": 66
    }
   },
   {
@@ -107084,6 +107745,37 @@
    }
   },
   {
+   "repo": "bethzyy/tcm-eval-harness",
+   "url": "https://github.com/bethzyy/tcm-eval-harness",
+   "first_seen": "2026-11-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-11-29",
+   "stars": 0,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-11-29",
+   "stars_per_day_lifetime": 0.0,
+   "topics": [
+    "benchmark",
+    "llm-evaluation",
+    "non-inferiority",
+    "regression-testing",
+    "reproducibility",
+    "tcm",
+    "traditional-chinese-medicine"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "中医 大模型 in:name,description",
+    "sort": "stars",
+    "query_breadth": 36,
+    "position": 32
+   }
+  },
+  {
    "repo": "calesthio/OpenMontage",
    "url": "https://github.com/calesthio/OpenMontage",
    "first_seen": "2026-07-21",
@@ -107369,7 +108061,7 @@
    }
   }
  ],
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "status_enum": [
   "pending",
   "debated",
