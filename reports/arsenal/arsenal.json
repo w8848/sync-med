@@ -13392,6 +13392,42 @@
    }
   },
   {
+   "repo": "spree/spree",
+   "url": "https://github.com/spree/spree",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 15863,
+   "license": "BSD-3-Clause",
+   "license_family": "permissive",
+   "lang": "Ruby",
+   "pushed_at": "2026-12-01",
+   "created_at": "2008-03-10",
+   "stars_per_day_lifetime": 2.32,
+   "topics": [
+    "ai-agents",
+    "b2b-commerce",
+    "docker",
+    "e-commerce",
+    "ecommerce",
+    "ecommerce-api",
+    "ecommerce-framework",
+    "ecommerce-platform",
+    "headless",
+    "headless-commerce",
+    "headless-ecommerce",
+    "marketplace"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-01",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 36
+   }
+  },
+  {
    "repo": "owainlewis/awesome-artificial-intelligence",
    "url": "https://github.com/owainlewis/awesome-artificial-intelligence",
    "first_seen": "2026-08-16",
@@ -26213,6 +26249,42 @@
    }
   },
   {
+   "repo": "atilaahmettaner/tradingmcp",
+   "url": "https://github.com/atilaahmettaner/tradingmcp",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 5360,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-01",
+   "created_at": "2025-08-08",
+   "stars_per_day_lifetime": 11.17,
+   "topics": [
+    "claude-desktop",
+    "cryptocurrency",
+    "futures",
+    "market-data",
+    "mcp-server",
+    "mcp-tools",
+    "model-context-protocol",
+    "openclaw",
+    "stock-market",
+    "technical-analysis",
+    "trading-mcp",
+    "trading-strategies"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-01",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 76
+   }
+  },
+  {
    "repo": "denizsafak/abogen",
    "url": "https://github.com/denizsafak/abogen",
    "first_seen": "2026-07-26",
@@ -28530,6 +28602,28 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 12
+   }
+  },
+  {
+   "repo": "xxnuo/MTranServer",
+   "url": "https://github.com/xxnuo/MTranServer",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 4760,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "C++",
+   "pushed_at": "2026-12-01",
+   "created_at": "2025-02-06",
+   "stars_per_day_lifetime": 7.18,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-11-01",
+    "sort": "stars",
+    "query_breadth": 45,
+    "position": 19
    }
   },
   {
@@ -45320,6 +45414,42 @@
    }
   },
   {
+   "repo": "qianyiai/KuroCat",
+   "url": "https://github.com/qianyiai/KuroCat",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 2438,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-01",
+   "created_at": "2026-11-21",
+   "stars_per_day_lifetime": 243.8,
+   "topics": [
+    "3d",
+    "ai-companion",
+    "android",
+    "bongo-cat",
+    "bongocat",
+    "claude-code",
+    "codex",
+    "cross-platform",
+    "desktop-pet",
+    "keyboard-visualizer",
+    "kurocat",
+    "linux"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 35
+   }
+  },
+  {
    "repo": "ARPSyndicate/awesome-intelligence",
    "url": "https://github.com/ARPSyndicate/awesome-intelligence",
    "first_seen": "2026-11-19",
@@ -50061,6 +50191,34 @@
    }
   },
   {
+   "repo": "zingchart/awesome-charting",
+   "url": "https://github.com/zingchart/awesome-charting",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 2122,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-11-30",
+   "created_at": "2016-02-18",
+   "stars_per_day_lifetime": 0.54,
+   "topics": [
+    "awesome-list",
+    "charts",
+    "commercial",
+    "javascript",
+    "open-source"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 59
+   }
+  },
+  {
    "repo": "LeoYeAI/openclaw-master-skills",
    "url": "https://github.com/LeoYeAI/openclaw-master-skills",
    "first_seen": "2026-08-16",
@@ -52738,6 +52896,41 @@
    }
   },
   {
+   "repo": "EinGuterWaran/awesome-opensource-boilerplates",
+   "url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 2017,
+   "license": "CC0-1.0",
+   "license_family": "permissive",
+   "pushed_at": "2026-11-30",
+   "created_at": "2024-11-10",
+   "stars_per_day_lifetime": 2.69,
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "boilerplate",
+    "boilerplates",
+    "open-source",
+    "open-source-saas",
+    "open-source-saas-boilerplate",
+    "saas",
+    "saas-boilerplate",
+    "starter-kit",
+    "starter-template",
+    "starters"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 70
+   }
+  },
+  {
    "repo": "TNT-Likely/PanWatch",
    "url": "https://github.com/TNT-Likely/PanWatch",
    "first_seen": "2026-10-06",
@@ -53173,6 +53366,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 64
+   }
+  },
+  {
+   "repo": "pAulseperformance/awesome-pinescript",
+   "url": "https://github.com/pAulseperformance/awesome-pinescript",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 2009,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-11-30",
+   "created_at": "2020-08-18",
+   "stars_per_day_lifetime": 0.88,
+   "topics": [
+    "algorithmic-trading",
+    "awesome",
+    "awesome-list",
+    "collections",
+    "pine",
+    "pinescript",
+    "pinescript-guides",
+    "pinescript-indicators",
+    "pinescript-strategies",
+    "pinescript-tricks",
+    "script",
+    "trading"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 93
    }
   },
   {
@@ -61598,6 +61827,42 @@
    }
   },
   {
+   "repo": "bytedoger/awesome-OpenPrice",
+   "url": "https://github.com/bytedoger/awesome-OpenPrice",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 1190,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-01",
+   "created_at": "2026-07-16",
+   "stars_per_day_lifetime": 8.62,
+   "topics": [
+    "ai-pricing",
+    "ai-subscription",
+    "anthropic",
+    "antigravity",
+    "api-proxy",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-api",
+    "gemini-pro"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "API 中转 in:name,description stars:>100 pushed:>2026-09-02",
+    "sort": "stars",
+    "query_breadth": 24,
+    "position": 5
+   }
+  },
+  {
    "repo": "uhub/awesome-python",
    "url": "https://github.com/uhub/awesome-python",
    "first_seen": "2026-07-26",
@@ -65049,6 +65314,42 @@
    }
   },
   {
+   "repo": "kurbaitaev/ghost-editor",
+   "url": "https://github.com/kurbaitaev/ghost-editor",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 1003,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-01",
+   "created_at": "2026-09-24",
+   "stars_per_day_lifetime": 14.75,
+   "topics": [
+    "agent-skills",
+    "ai-video-editor",
+    "capcut-alternative",
+    "captions",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "content-creation",
+    "hyperframes",
+    "instagram-reels",
+    "motion-graphics",
+    "opus-clip-alternative"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:content-creation stars:>1000 pushed:>2026-09-02",
+    "sort": "stars",
+    "query_breadth": 21,
+    "position": 20
+   }
+  },
+  {
    "repo": "sirkirby/unifi-mcp",
    "url": "https://github.com/sirkirby/unifi-mcp",
    "first_seen": "2026-11-04",
@@ -67519,6 +67820,28 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 56
+   }
+  },
+  {
+   "repo": "pexoai/pexo-skills",
+   "url": "https://github.com/pexoai/pexo-skills",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 841,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Shell",
+   "pushed_at": "2026-12-01",
+   "created_at": "2026-03-04",
+   "stars_per_day_lifetime": 3.09,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 76
    }
   },
   {
@@ -74619,6 +74942,28 @@
     "sort": "updated",
     "query_breadth": 72,
     "position": 20
+   }
+  },
+  {
+   "repo": "forguse/ref-to-pptx-skill",
+   "url": "https://github.com/forguse/ref-to-pptx-skill",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 511,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-01",
+   "created_at": "2026-11-28",
+   "stars_per_day_lifetime": 170.33,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-01",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 97
    }
   },
   {
@@ -92608,6 +92953,36 @@
    }
   },
   {
+   "repo": "JeffYu55/antigravity-armor",
+   "url": "https://github.com/JeffYu55/antigravity-armor",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 215,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-11-22",
+   "created_at": "2026-09-16",
+   "stars_per_day_lifetime": 2.83,
+   "topics": [
+    "antigravity",
+    "devtools",
+    "hooks",
+    "prompt-engineering",
+    "proxy",
+    "reverse-engineering"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-02",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 98
+   }
+  },
+  {
    "repo": "TreapGoGo/deepseek-whale-girl",
    "url": "https://github.com/TreapGoGo/deepseek-whale-girl",
    "first_seen": "2026-10-02",
@@ -101447,6 +101822,28 @@
    }
   },
   {
+   "repo": "10291124jcjc-dotcom/guiji-storybook-english",
+   "url": "https://github.com/10291124jcjc-dotcom/guiji-storybook-english",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 116,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-11-28",
+   "created_at": "2026-11-28",
+   "stars_per_day_lifetime": 38.67,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-02",
+    "sort": "stars",
+    "query_breadth": 68,
+    "position": 61
+   }
+  },
+  {
    "repo": "liuhaisi2026212-maker/taishang-laojun",
    "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
    "first_seen": "2026-10-27",
@@ -103068,6 +103465,37 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 71
+   }
+  },
+  {
+   "repo": "waw666waw666/awesome-ai-relay-and-cards",
+   "url": "https://github.com/waw666waw666/awesome-ai-relay-and-cards",
+   "first_seen": "2026-12-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-01",
+   "stars": 105,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-11-26",
+   "created_at": "2026-10-15",
+   "stars_per_day_lifetime": 2.23,
+   "topics": [
+    "ai",
+    "anti-trap",
+    "api-relay",
+    "awesome",
+    "chatgpt",
+    "claude",
+    "pricing-tracker"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "API 中转 in:name,description stars:>100 pushed:>2026-09-02",
+    "sort": "stars",
+    "query_breadth": 24,
+    "position": 23
    }
   },
   {
@@ -108578,7 +109006,7 @@
    }
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "status_enum": [
   "pending",
   "debated",
