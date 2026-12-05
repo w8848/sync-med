@@ -53808,6 +53808,42 @@
    }
   },
   {
+   "repo": "heymrun/heym",
+   "url": "https://github.com/heymrun/heym",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 2013,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-05",
+   "created_at": "2026-03-28",
+   "stars_per_day_lifetime": 7.99,
+   "topics": [
+    "a2a",
+    "a2a-mcp",
+    "a2a-server",
+    "agentic-ai",
+    "ai-agents",
+    "ai-agents-framework",
+    "ai-assistant",
+    "automation",
+    "coding-agent",
+    "evals",
+    "human-in-the-loop",
+    "kubernetes"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-05",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 38
+   }
+  },
+  {
    "repo": "qybaihe/bla",
    "url": "https://github.com/qybaihe/bla",
    "first_seen": "2026-11-03",
@@ -65612,6 +65648,42 @@
    }
   },
   {
+   "repo": "erkamyaman/safe-anything",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 1010,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-11-22",
+   "stars_per_day_lifetime": 77.69,
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "cli",
+    "codex",
+    "cursor",
+    "devsecops",
+    "mcp",
+    "osv",
+    "owasp",
+    "rust",
+    "sast"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-05",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 91
+   }
+  },
+  {
    "repo": "cisco-ai-defense/mcp-scanner",
    "url": "https://github.com/cisco-ai-defense/mcp-scanner",
    "first_seen": "2026-08-06",
@@ -72581,6 +72653,42 @@
    }
   },
   {
+   "repo": "alchaincyf/huashu-chrome",
+   "url": "https://github.com/alchaincyf/huashu-chrome",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 620,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-05",
+   "created_at": "2026-08-26",
+   "stars_per_day_lifetime": 6.14,
+   "topics": [
+    "ai-agents",
+    "browser-automation",
+    "chrome-extension",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "huashu-skills",
+    "mcp",
+    "mcp-server",
+    "openclaw",
+    "opencode"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 63,
+    "position": 38
+   }
+  },
+  {
    "repo": "cometcanaryview7/canva-pro",
    "url": "https://github.com/cometcanaryview7/canva-pro",
    "first_seen": "2026-09-10",
@@ -74369,6 +74477,40 @@
     "sort": "stars",
     "query_breadth": 2,
     "position": 1
+   }
+  },
+  {
+   "repo": "OuterSpacee/free-ai-apis",
+   "url": "https://github.com/OuterSpacee/free-ai-apis",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 548,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-03-30",
+   "stars_per_day_lifetime": 2.19,
+   "topics": [
+    "ai",
+    "api",
+    "awesome-list",
+    "developer-tools",
+    "free-api",
+    "free-tier",
+    "generative-ai",
+    "llm",
+    "machine-learning",
+    "openai-compatible",
+    "public-apis"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:free-api stars:>300 pushed:>2026-09-06",
+    "sort": "stars",
+    "query_breadth": 16,
+    "position": 7
    }
   },
   {
@@ -77151,6 +77293,41 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 71
+   }
+  },
+  {
+   "repo": "rinbayconra1977/mit-institute-free-ai-api",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 492,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-12-04",
+   "stars_per_day_lifetime": 492.0,
+   "topics": [
+    "ai-api",
+    "ai-models",
+    "api-gateway",
+    "artificial-intelligence",
+    "chatbot",
+    "claude",
+    "developer-tools",
+    "free-ai",
+    "free-api",
+    "free-llm",
+    "glm",
+    "gpt"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:free-api stars:>300 pushed:>2026-09-06",
+    "sort": "stars",
+    "query_breadth": 16,
+    "position": 10
    }
   },
   {
@@ -80882,6 +81059,39 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 17
+   }
+  },
+  {
+   "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 399,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Jupyter Notebook",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-12-01",
+   "stars_per_day_lifetime": 99.75,
+   "topics": [
+    "chinese",
+    "deep-learning",
+    "from-scratch",
+    "gpt",
+    "llm",
+    "lora",
+    "pytorch",
+    "transformer",
+    "tutorial"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "微调 in:name,description stars:>300 pushed:>2026-09-06",
+    "sort": "stars",
+    "query_breadth": 26,
+    "position": 22
    }
   },
   {
@@ -97796,6 +98006,33 @@
    }
   },
   {
+   "repo": "jinzhezenggroup/computational-chemistry-agent-skills",
+   "url": "https://github.com/jinzhezenggroup/computational-chemistry-agent-skills",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 202,
+   "license": "LGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2026-12-05",
+   "created_at": "2026-02-20",
+   "stars_per_day_lifetime": 0.7,
+   "topics": [
+    "agent-skills",
+    "computational-chemistry",
+    "openclaw"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-05",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 30
+   }
+  },
+  {
    "repo": "lornshrimp/Lorn.NovelWriteSkills",
    "url": "https://github.com/lornshrimp/Lorn.NovelWriteSkills",
    "first_seen": "2026-09-04",
@@ -103344,6 +103581,38 @@
     "sort": "stars",
     "query_breadth": 28,
     "position": 26
+   }
+  },
+  {
+   "repo": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
+   "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 110,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-11-26",
+   "stars_per_day_lifetime": 12.22,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "awesome-list",
+    "claude",
+    "claude-code",
+    "scrapeops",
+    "web-scraping",
+    "web-scraping-insider"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 63,
+    "position": 61
    }
   },
   {
@@ -109976,6 +110245,28 @@
    }
   },
   {
+   "repo": "mzx-debug/tcm-kgqa-demo",
+   "url": "https://github.com/mzx-debug/tcm-kgqa-demo",
+   "first_seen": "2026-12-05",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-05",
+   "stars": 0,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-04",
+   "created_at": "2026-12-02",
+   "stars_per_day_lifetime": 0.0,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "中医 大模型 in:name,description",
+    "sort": "stars",
+    "query_breadth": 37,
+    "position": 29
+   }
+  },
+  {
    "repo": "noct6/tcm-cough-diagnosis",
    "url": "https://github.com/noct6/tcm-cough-diagnosis",
    "first_seen": "2026-08-05",
@@ -110073,7 +110364,7 @@
    }
   }
  ],
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "status_enum": [
   "pending",
   "debated",
