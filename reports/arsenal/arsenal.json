@@ -10038,6 +10038,32 @@
    }
   },
   {
+   "repo": "datawhalechina/llm-cookbook",
+   "url": "https://github.com/datawhalechina/llm-cookbook",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 24983,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Jupyter Notebook",
+   "pushed_at": "2026-12-07",
+   "created_at": "2023-04-28",
+   "stars_per_day_lifetime": 18.94,
+   "topics": [
+    "cookbook",
+    "llm"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-11-07",
+    "sort": "stars",
+    "query_breadth": 51,
+    "position": 5
+   }
+  },
+  {
    "repo": "flipped-aurora/gin-vue-admin",
    "url": "https://github.com/flipped-aurora/gin-vue-admin",
    "first_seen": "2026-07-31",
@@ -21139,6 +21165,28 @@
    }
   },
   {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 7728,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-10-24",
+   "created_at": "2026-07-18",
+   "stars_per_day_lifetime": 54.42,
+   "found_by": {
+    "dimension": "category",
+    "query": "agent skill in:name,description stars:>300 pushed:>2026-09-08",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 91
+   }
+  },
+  {
    "repo": "flyteorg/flyte",
    "url": "https://github.com/flyteorg/flyte",
    "first_seen": "2026-10-16",
@@ -24069,6 +24117,36 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 95
+   }
+  },
+  {
+   "repo": "Jakeschincariol/founder-skill",
+   "url": "https://github.com/Jakeschincariol/founder-skill",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 6124,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-10-07",
+   "created_at": "2026-10-07",
+   "stars_per_day_lifetime": 100.39,
+   "topics": [
+    "business-plan",
+    "claude-code",
+    "claude-skills",
+    "startup",
+    "subagents",
+    "unit-economics"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>500 pushed:>2026-09-08",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 98
    }
   },
   {
@@ -47501,6 +47579,42 @@
    }
   },
   {
+   "repo": "AtomicBot-ai/Atomic-Chat",
+   "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 2313,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-03-31",
+   "stars_per_day_lifetime": 9.22,
+   "topics": [
+    "ai-chat",
+    "ai-tools",
+    "apple-silicon",
+    "chatgpt",
+    "deepseek",
+    "desktop-app",
+    "gemma",
+    "gguf",
+    "gpt-oss",
+    "llamacpp",
+    "llm",
+    "llm-inference"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 15
+   }
+  },
+  {
    "repo": "superdesigndev/treg",
    "url": "https://github.com/superdesigndev/treg",
    "first_seen": "2026-09-23",
@@ -53509,6 +53623,42 @@
    }
   },
   {
+   "repo": "fancydirty/mediary-scout",
+   "url": "https://github.com/fancydirty/mediary-scout",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 2022,
+   "license": "0BSD",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-06-21",
+   "stars_per_day_lifetime": 11.96,
+   "topics": [
+    "ai-agent",
+    "cloud-drive",
+    "docker",
+    "electron",
+    "emby",
+    "homelab",
+    "infuse",
+    "jellyfin",
+    "media-automation",
+    "media-server",
+    "nas",
+    "nextjs"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:ai-agent stars:>2000 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 51
+   }
+  },
+  {
    "repo": "isair/jarvis",
    "url": "https://github.com/isair/jarvis",
    "first_seen": "2026-10-13",
@@ -54486,6 +54636,41 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 28
+   }
+  },
+  {
+   "repo": "openchoreo/openchoreo",
+   "url": "https://github.com/openchoreo/openchoreo",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 2005,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2026-12-07",
+   "created_at": "2025-02-28",
+   "stars_per_day_lifetime": 3.1,
+   "topics": [
+    "ai-agents",
+    "ci-cd",
+    "cncf",
+    "developer-platform",
+    "devops",
+    "gitops",
+    "internal-developer-platform",
+    "kubernetes",
+    "mcp",
+    "observability",
+    "platform-engineering"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 27
    }
   },
   {
@@ -71359,6 +71544,42 @@
    }
   },
   {
+   "repo": "HuangZC0419/Label-fast",
+   "url": "https://github.com/HuangZC0419/Label-fast",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 685,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-01-12",
+   "stars_per_day_lifetime": 2.08,
+   "topics": [
+    "annotation",
+    "annotation-tool",
+    "chinese-nlp",
+    "data-labeling",
+    "document-annotation",
+    "image-annotation",
+    "information-extraction",
+    "labeling-tool",
+    "llm",
+    "llm-training-data",
+    "multimodal",
+    "named-entity-recognition"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese-nlp stars:>200 pushed:>2026-09-08",
+    "sort": "stars",
+    "query_breadth": 5,
+    "position": 4
+   }
+  },
+  {
    "repo": "soaring-xiongkulu/easyaiot",
    "url": "https://github.com/soaring-xiongkulu/easyaiot",
    "first_seen": "2026-08-18",
@@ -72569,6 +72790,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 37
+   }
+  },
+  {
+   "repo": "skygazer42/ragvia",
+   "url": "https://github.com/skygazer42/ragvia",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 629,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-07",
+   "created_at": "2025-11-28",
+   "stars_per_day_lifetime": 1.68,
+   "topics": [
+    "dify",
+    "document-parsing",
+    "enterprise-rag",
+    "fastapi",
+    "graphrag",
+    "hybrid-search",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm",
+    "milvus",
+    "nextjs",
+    "rag"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "RAG 知识库 in:name,description stars:>200",
+    "sort": "stars",
+    "query_breadth": 32,
+    "position": 12
    }
   },
   {
@@ -75390,6 +75647,28 @@
    }
   },
   {
+   "repo": "daman-ovo-0404/tarot-skill",
+   "url": "https://github.com/daman-ovo-0404/tarot-skill",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 534,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-03-03",
+   "stars_per_day_lifetime": 1.91,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 58
+   }
+  },
+  {
    "repo": "supercli-site/xiaobai-kanban",
    "url": "https://github.com/supercli-site/xiaobai-kanban",
    "first_seen": "2026-11-16",
@@ -76260,6 +76539,40 @@
     "sort": "updated",
     "query_breadth": 73,
     "position": 31
+   }
+  },
+  {
+   "repo": "bayshier/voicestudio-zh",
+   "url": "https://github.com/bayshier/voicestudio-zh",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 509,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2026-11-30",
+   "created_at": "2026-08-31",
+   "stars_per_day_lifetime": 5.19,
+   "topics": [
+    "audiobook",
+    "chinese",
+    "elevenlabs",
+    "local-first",
+    "localization",
+    "speech-synthesis",
+    "transcription",
+    "tts",
+    "voice-cloning",
+    "voice-design"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 69
    }
   },
   {
@@ -97342,6 +97655,39 @@
    }
   },
   {
+   "repo": "antongulin/opencode-skill-creator",
+   "url": "https://github.com/antongulin/opencode-skill-creator",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 205,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-06",
+   "created_at": "2026-04-09",
+   "stars_per_day_lifetime": 0.85,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "benchmarking",
+    "developer-tools",
+    "llm-evaluation",
+    "opencode",
+    "opencode-plugin",
+    "skill-creator",
+    "typescript"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 96
+   }
+  },
+  {
    "repo": "csyangwen/dsh-memory-evolve",
    "url": "https://github.com/csyangwen/dsh-memory-evolve",
    "first_seen": "2026-08-21",
@@ -99117,6 +99463,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 28
+   }
+  },
+  {
+   "repo": "jaccen/Awesome-Gaussian-Skills",
+   "url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 201,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-04-28",
+   "stars_per_day_lifetime": 0.9,
+   "topics": [
+    "3d-gaussian-splatting",
+    "3dgs",
+    "ai-agent",
+    "ai-skills",
+    "arxiv",
+    "claude-code",
+    "computer-graphics",
+    "cvpr",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "gaussian-splatting"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-07",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 43
    }
   },
   {
@@ -102954,6 +103336,42 @@
     "sort": "stars",
     "query_breadth": 28,
     "position": 27
+   }
+  },
+  {
+   "repo": "pddamq/ReelFlow",
+   "url": "https://github.com/pddamq/ReelFlow",
+   "first_seen": "2026-12-07",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-07",
+   "stars": 123,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-06",
+   "created_at": "2026-12-04",
+   "stars_per_day_lifetime": 41.0,
+   "topics": [
+    "ai-agent",
+    "ai-video",
+    "bilibili",
+    "douyin",
+    "douyin-cli",
+    "douyin-open-cli",
+    "douyin-publish",
+    "fastapi",
+    "ffmpeg",
+    "local-first",
+    "mcp",
+    "mcp-server"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 64,
+    "position": 62
    }
   },
   {
@@ -110786,7 +111204,7 @@
    }
   }
  ],
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "status_enum": [
   "pending",
   "debated",
