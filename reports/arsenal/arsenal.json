@@ -29118,6 +29118,42 @@
    }
   },
   {
+   "repo": "dimensionalOS/dimos",
+   "url": "https://github.com/dimensionalOS/dimos",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 4841,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-13",
+   "created_at": "2024-10-19",
+   "stars_per_day_lifetime": 6.17,
+   "topics": [
+    "ai-agents",
+    "embodied-ai",
+    "humanoid",
+    "llm",
+    "manipulation",
+    "mcp",
+    "mujoco",
+    "navigation",
+    "physical-ai",
+    "python",
+    "quadruped",
+    "robot"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 82
+   }
+  },
+  {
    "repo": "ag2ai/ag2",
    "url": "https://github.com/ag2ai/ag2",
    "first_seen": "2026-08-06",
@@ -29621,6 +29657,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 50
+   }
+  },
+  {
+   "repo": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 4669,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-12",
+   "created_at": "2026-04-16",
+   "stars_per_day_lifetime": 19.37,
+   "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "team-inbox",
+    "typescript"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-13",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 97
    }
   },
   {
@@ -32643,6 +32715,42 @@
    }
   },
   {
+   "repo": "strukto-ai/mirage",
+   "url": "https://github.com/strukto-ai/mirage",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 4041,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-05-06",
+   "stars_per_day_lifetime": 18.29,
+   "topics": [
+    "agent-sandbox",
+    "agent-tools",
+    "ai-agents",
+    "bash",
+    "claude-code",
+    "dsh-plugin",
+    "filesystem",
+    "fuse",
+    "herdr-plugin",
+    "llm-agents",
+    "mcp",
+    "openai-agents"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 24
+   }
+  },
+  {
    "repo": "groupultra/telegram-search",
    "url": "https://github.com/groupultra/telegram-search",
    "first_seen": "2026-08-02",
@@ -34043,6 +34151,40 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 51
+   }
+  },
+  {
+   "repo": "crazycodeboy/awesome-flutter-cn",
+   "url": "https://github.com/crazycodeboy/awesome-flutter-cn",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 3826,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Dart",
+   "pushed_at": "2026-12-13",
+   "created_at": "2018-06-21",
+   "stars_per_day_lifetime": 1.24,
+   "topics": [
+    "android",
+    "flutter",
+    "flutter-app",
+    "flutter-articles",
+    "flutter-components",
+    "flutter-navigation",
+    "flutter-plugins",
+    "flutter-tutorial",
+    "flutter-videos",
+    "ios"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 1
    }
   },
   {
@@ -68425,6 +68567,28 @@
    }
   },
   {
+   "repo": "gosuda/The-Dalcom-Skills",
+   "url": "https://github.com/gosuda/The-Dalcom-Skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 962,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-12",
+   "created_at": "2026-10-28",
+   "stars_per_day_lifetime": 20.91,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 79
+   }
+  },
+  {
    "repo": "dromara/dante-cloud",
    "url": "https://github.com/dromara/dante-cloud",
    "first_seen": "2026-09-09",
@@ -77553,6 +77717,28 @@
    }
   },
   {
+   "repo": "OWASP/www-project-agentic-skills-top-10",
+   "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 516,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "HTML",
+   "pushed_at": "2026-12-12",
+   "created_at": "2026-03-21",
+   "stars_per_day_lifetime": 1.93,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 85
+   }
+  },
+  {
    "repo": "Nikolay-Shirokov/cc-1c-skills",
    "url": "https://github.com/Nikolay-Shirokov/cc-1c-skills",
    "first_seen": "2026-08-10",
@@ -78703,6 +78889,39 @@
     "sort": "updated",
     "query_breadth": 91,
     "position": 60
+   }
+  },
+  {
+   "repo": "builderz-labs/marketing-dashboard",
+   "url": "https://github.com/builderz-labs/marketing-dashboard",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 501,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-10",
+   "created_at": "2026-02-13",
+   "stars_per_day_lifetime": 1.65,
+   "topics": [
+    "ai-agents",
+    "analytics",
+    "crm",
+    "marketing-ops",
+    "nextjs",
+    "openclaw",
+    "outreach",
+    "sqlite",
+    "typescript"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "content automation in:name,description stars:>500 pushed:>2026-09-14",
+    "sort": "stars",
+    "query_breadth": 7,
+    "position": 6
    }
   },
   {
@@ -86580,6 +86799,28 @@
    }
   },
   {
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 330,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-12",
+   "created_at": "2026-12-12",
+   "stars_per_day_lifetime": 330.0,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-14",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 81
+   }
+  },
+  {
    "repo": "Chadwuo/li-ji-weapp",
    "url": "https://github.com/Chadwuo/li-ji-weapp",
    "first_seen": "2026-07-29",
@@ -90516,6 +90757,28 @@
    }
   },
   {
+   "repo": "hhikr/endfield-ui-skill",
+   "url": "https://github.com/hhikr/endfield-ui-skill",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 283,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "HTML",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-10-17",
+   "stars_per_day_lifetime": 4.96,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 51
+   }
+  },
+  {
    "repo": "fatihaydost/brand-identity-skill",
    "url": "https://github.com/fatihaydost/brand-identity-skill",
    "first_seen": "2026-11-02",
@@ -91139,6 +91402,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 88
+   }
+  },
+  {
+   "repo": "YCC-Lover/research-starter-skills",
+   "url": "https://github.com/YCC-Lover/research-starter-skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 271,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-10-05",
+   "stars_per_day_lifetime": 3.93,
+   "topics": [
+    "academic-presentations",
+    "academic-research",
+    "academic-writing",
+    "agent-skills",
+    "codex",
+    "codex-skills",
+    "graduate-research",
+    "literature-review",
+    "paper-writing",
+    "powerpoint",
+    "reproducible-research",
+    "research-assistant"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 65
    }
   },
   {
@@ -95753,6 +96052,28 @@
    }
   },
   {
+   "repo": "dminghao12-dotcom/bluewhite-ppt-skills",
+   "url": "https://github.com/dminghao12-dotcom/bluewhite-ppt-skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 220,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-11-10",
+   "stars_per_day_lifetime": 6.67,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 37
+   }
+  },
+  {
    "repo": "masonmosen/muse-video-prompt-skill",
    "url": "https://github.com/masonmosen/muse-video-prompt-skill",
    "first_seen": "2026-11-25",
@@ -100103,6 +100424,28 @@
    }
   },
   {
+   "repo": "NVIDIA-Medtech/medical-AI-skills",
+   "url": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 203,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-05-18",
+   "stars_per_day_lifetime": 0.97,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 9
+   }
+  },
+  {
    "repo": "NeverSight/learn-skills.dev",
    "url": "https://github.com/NeverSight/learn-skills.dev",
    "first_seen": "2026-08-25",
@@ -100657,6 +101000,28 @@
    }
   },
   {
+   "repo": "joutaojian/arkvol-skill",
+   "url": "https://github.com/joutaojian/arkvol-skill",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 202,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-07-11",
+   "stars_per_day_lifetime": 1.3,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 55
+   }
+  },
+  {
    "repo": "lornshrimp/Lorn.NovelWriteSkills",
    "url": "https://github.com/lornshrimp/Lorn.NovelWriteSkills",
    "first_seen": "2026-09-04",
@@ -100769,6 +101134,28 @@
     "sort": "stars",
     "query_breadth": 68,
     "position": 67
+   }
+  },
+  {
+   "repo": "willdphan/willphan-skills",
+   "url": "https://github.com/willdphan/willphan-skills",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 202,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-12",
+   "created_at": "2026-12-03",
+   "stars_per_day_lifetime": 20.2,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-13",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 87
    }
   },
   {
@@ -104104,6 +104491,38 @@
     "sort": "stars",
     "query_breadth": 28,
     "position": 24
+   }
+  },
+  {
+   "repo": "seme-org/open-director",
+   "url": "https://github.com/seme-org/open-director",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 140,
+   "license": "LGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-05-03",
+   "stars_per_day_lifetime": 0.62,
+   "topics": [
+    "ai-video",
+    "gemini",
+    "nextjs",
+    "openai",
+    "storyboard",
+    "subtitle",
+    "text-to-video",
+    "video-generator"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-14",
+    "sort": "stars",
+    "query_breadth": 74,
+    "position": 59
    }
   },
   {
@@ -109594,6 +110013,41 @@
    }
   },
   {
+   "repo": "HeyChengC/bighead-collage",
+   "url": "https://github.com/HeyChengC/bighead-collage",
+   "first_seen": "2026-12-13",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-13",
+   "stars": 101,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-02",
+   "created_at": "2026-10-27",
+   "stars_per_day_lifetime": 2.15,
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "collage",
+    "douyin",
+    "short-video",
+    "skill",
+    "text-to-video",
+    "video-generation"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-14",
+    "sort": "stars",
+    "query_breadth": 74,
+    "position": 73
+   }
+  },
+  {
    "repo": "JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant",
    "url": "https://github.com/JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant",
    "first_seen": "2026-08-16",
@@ -113367,7 +113821,7 @@
    }
   }
  ],
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "status_enum": [
   "pending",
   "debated",
