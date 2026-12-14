@@ -4168,6 +4168,38 @@
    }
   },
   {
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 100168,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-14",
+   "created_at": "2026-02-08",
+   "stars_per_day_lifetime": 324.17,
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "code",
+    "vibe-coding"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "stars:>100000 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 0
+   }
+  },
+  {
    "repo": "ruanyf/weekly",
    "url": "https://github.com/ruanyf/weekly",
    "first_seen": "2026-08-13",
@@ -14077,6 +14109,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 21
+   }
+  },
+  {
+   "repo": "CodebuffAI/freebuff",
+   "url": "https://github.com/CodebuffAI/freebuff",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 14696,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-14",
+   "created_at": "2024-07-09",
+   "stars_per_day_lifetime": 16.55,
+   "topics": [
+    "ai-agent",
+    "ai-coding-agent",
+    "app-builder",
+    "autonomous-agents",
+    "cli",
+    "code-generation",
+    "coding-agent",
+    "deepseek",
+    "desktop-app",
+    "developer-tools",
+    "free",
+    "full-stack"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:ai-agent stars:>2000 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 48
    }
   },
   {
@@ -29306,6 +29374,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 43
+   }
+  },
+  {
+   "repo": "KaijuEngine/kaiju",
+   "url": "https://github.com/KaijuEngine/kaiju",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 4771,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Go",
+   "pushed_at": "2026-12-14",
+   "created_at": "2023-11-17",
+   "stars_per_day_lifetime": 4.25,
+   "topics": [
+    "2d-game-engine",
+    "3d-game-engine",
+    "ai-agents",
+    "ai-assisted",
+    "game-development",
+    "game-editor",
+    "game-engine",
+    "gamedev",
+    "golang",
+    "lua",
+    "mcp-server",
+    "vulkan"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 67
    }
   },
   {
@@ -58271,6 +58375,34 @@
    }
   },
   {
+   "repo": "AvdLee/Swift-Concurrency-Agent-Skill",
+   "url": "https://github.com/AvdLee/Swift-Concurrency-Agent-Skill",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 1742,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-14",
+   "created_at": "2026-01-07",
+   "stars_per_day_lifetime": 5.11,
+   "topics": [
+    "agent-skills",
+    "async-await",
+    "swift",
+    "swift-actor",
+    "swift-concurrency"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 25
+   }
+  },
+  {
    "repo": "charent/ChatLM-mini-Chinese",
    "url": "https://github.com/charent/ChatLM-mini-Chinese",
    "first_seen": "2026-11-22",
@@ -65117,6 +65249,42 @@
     "sort": "stars",
     "query_breadth": 42,
     "position": 21
+   }
+  },
+  {
+   "repo": "urzeye/ophel",
+   "url": "https://github.com/urzeye/ophel",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 1109,
+   "license": "GPL-3.0",
+   "license_family": "copyleft",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-14",
+   "created_at": "2025-12-30",
+   "stars_per_day_lifetime": 3.18,
+   "topics": [
+    "ai-assistant",
+    "ai-chat",
+    "ai-studio",
+    "ai-workflow",
+    "browser-extension",
+    "chatgpt",
+    "chrome-extension",
+    "claude",
+    "deepseek",
+    "deepseek-harness",
+    "gemini",
+    "grok"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-15",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 36
    }
   },
   {
@@ -77890,6 +78058,37 @@
    }
   },
   {
+   "repo": "kingcharleslzy-ai/sentetrader",
+   "url": "https://github.com/kingcharleslzy-ai/sentetrader",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 512,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2026-12-09",
+   "created_at": "2026-10-18",
+   "stars_per_day_lifetime": 8.98,
+   "topics": [
+    "ai-agent",
+    "ai-trading-assistant",
+    "chinese",
+    "futures",
+    "sente",
+    "sentetrader",
+    "trading"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 62
+   }
+  },
+  {
    "repo": "qilaidev/IDM-Activation-Script-Chinese",
    "url": "https://github.com/qilaidev/IDM-Activation-Script-Chinese",
    "first_seen": "2026-09-07",
@@ -84675,6 +84874,35 @@
    }
   },
   {
+   "repo": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 370,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-14",
+   "created_at": "2026-12-11",
+   "stars_per_day_lifetime": 123.33,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "gemini",
+    "roblox",
+    "thumbnails"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 85
+   }
+  },
+  {
    "repo": "risesoft-y9/Email",
    "url": "https://github.com/risesoft-y9/Email",
    "first_seen": "2026-07-29",
@@ -84863,6 +85091,42 @@
     "sort": "stars",
     "query_breadth": 17,
     "position": 7
+   }
+  },
+  {
+   "repo": "w95/awesome-claude-corporate-skills",
+   "url": "https://github.com/w95/awesome-claude-corporate-skills",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 366,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-14",
+   "created_at": "2026-02-26",
+   "stars_per_day_lifetime": 1.26,
+   "topics": [
+    "ai-agents",
+    "ai-skills",
+    "anthropic",
+    "awesome-list",
+    "business",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "corporate",
+    "enterprise",
+    "finance",
+    "llm"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-14",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 34
    }
   },
   {
@@ -106992,6 +107256,28 @@
    }
   },
   {
+   "repo": "10291124jcjc-dotcom/ai-science-series",
+   "url": "https://github.com/10291124jcjc-dotcom/ai-science-series",
+   "first_seen": "2026-12-14",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-14",
+   "stars": 109,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-10-30",
+   "created_at": "2026-10-30",
+   "stars_per_day_lifetime": 2.42,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-15",
+    "sort": "stars",
+    "query_breadth": 76,
+    "position": 74
+   }
+  },
+  {
    "repo": "Mt-Youya/dsh-plugins",
    "url": "https://github.com/Mt-Youya/dsh-plugins",
    "first_seen": "2026-11-25",
@@ -113821,7 +114107,7 @@
    }
   }
  ],
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "status_enum": [
   "pending",
   "debated",
