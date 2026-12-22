@@ -5790,6 +5790,38 @@
    }
   },
   {
+   "repo": "DovAmir/awesome-design-patterns",
+   "url": "https://github.com/DovAmir/awesome-design-patterns",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 50211,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-21",
+   "created_at": "2018-06-04",
+   "stars_per_day_lifetime": 16.08,
+   "topics": [
+    "architecture",
+    "awesome",
+    "awesome-list",
+    "cloud-computing",
+    "design-patterns",
+    "gof-patterns",
+    "lists",
+    "microservices",
+    "resources"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 51
+   }
+  },
+  {
    "repo": "CherryHQ/cherry-studio",
    "url": "https://github.com/CherryHQ/cherry-studio",
    "first_seen": "2026-07-26",
@@ -17230,6 +17262,27 @@
    }
   },
   {
+   "repo": "svcvit/Awesome-Dify-Workflow",
+   "url": "https://github.com/svcvit/Awesome-Dify-Workflow",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 10815,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-21",
+   "created_at": "2024-07-16",
+   "stars_per_day_lifetime": 12.17,
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 58
+   }
+  },
+  {
    "repo": "hslatman/awesome-threat-intelligence",
    "url": "https://github.com/hslatman/awesome-threat-intelligence",
    "first_seen": "2026-10-31",
@@ -17669,6 +17722,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 2
+   }
+  },
+  {
+   "repo": "OthersideAI/self-operating-computer",
+   "url": "https://github.com/OthersideAI/self-operating-computer",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 10326,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-21",
+   "created_at": "2023-11-04",
+   "stars_per_day_lifetime": 9.03,
+   "topics": [
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents",
+    "automation",
+    "autonomous-agents",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-automation",
+    "gui-agent",
+    "multimodal",
+    "openai",
+    "pyautogui"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:ai-agent stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 82
    }
   },
   {
@@ -18373,6 +18462,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 17
+   }
+  },
+  {
+   "repo": "zenstory-ai/oh-story",
+   "url": "https://github.com/zenstory-ai/oh-story",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 9653,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-04-22",
+   "stars_per_day_lifetime": 39.56,
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-novel-writing",
+    "ai-writing",
+    "antigravity",
+    "chinese-novel",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "creative-writing",
+    "fiction-writing"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:ai-agent stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 69
    }
   },
   {
@@ -20606,6 +20731,40 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 74
+   }
+  },
+  {
+   "repo": "dimthink/PriceAI",
+   "url": "https://github.com/dimthink/PriceAI",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 8198,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-05-08",
+   "stars_per_day_lifetime": 35.96,
+   "topics": [
+    "ai",
+    "ai-subscription",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "grok",
+    "nextjs",
+    "price-comparison",
+    "price-tracker",
+    "supabase"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "API 中转 in:name,description stars:>100 pushed:>2026-09-23",
+    "sort": "stars",
+    "query_breadth": 32,
+    "position": 1
    }
   },
   {
@@ -24098,6 +24257,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 93
+   }
+  },
+  {
+   "repo": "Guyungy/damaihelper",
+   "url": "https://github.com/Guyungy/damaihelper",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 6284,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "HTML",
+   "pushed_at": "2026-12-21",
+   "created_at": "2023-05-12",
+   "stars_per_day_lifetime": 4.76,
+   "topics": [
+    "ai",
+    "concert",
+    "damai",
+    "github-pages",
+    "icalendar",
+    "ocr",
+    "ollama",
+    "python",
+    "react",
+    "selenium",
+    "tesseract",
+    "ticket-assistant"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "OCR 识别 in:name,description stars:>100 pushed:>2026-09-23",
+    "sort": "stars",
+    "query_breadth": 26,
+    "position": 0
    }
   },
   {
@@ -28200,6 +28395,42 @@
    }
   },
   {
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 5159,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-12-20",
+   "created_at": "2026-12-06",
+   "stars_per_day_lifetime": 322.44,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill",
+    "cursor",
+    "data-visualization",
+    "explainer-video",
+    "faceless-youtube",
+    "google-antigravity",
+    "manim"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-22",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 92
+   }
+  },
+  {
    "repo": "chuspeeism/dashi-ppt-skill",
    "url": "https://github.com/chuspeeism/dashi-ppt-skill",
    "first_seen": "2026-08-14",
@@ -28708,6 +28939,42 @@
    }
   },
   {
+   "repo": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 4973,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-10",
+   "created_at": "2026-11-22",
+   "stars_per_day_lifetime": 165.77,
+   "topics": [
+    "agent-readable",
+    "ai-agents",
+    "ai-screen-recorder",
+    "arec",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "cursor",
+    "local-first",
+    "macos",
+    "mcp-server",
+    "privacy"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-22",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 96
+   }
+  },
+  {
    "repo": "fallow-rs/fallow",
    "url": "https://github.com/fallow-rs/fallow",
    "first_seen": "2026-10-01",
@@ -29083,6 +29350,34 @@
     "sort": "stars",
     "query_breadth": 56,
     "position": 20
+   }
+  },
+  {
+   "repo": "VoltAgent/awesome-claude-design",
+   "url": "https://github.com/VoltAgent/awesome-claude-design",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 4904,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-04-18",
+   "stars_per_day_lifetime": 19.77,
+   "topics": [
+    "claude-code",
+    "claude-design",
+    "design-md",
+    "design-system",
+    "figma"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 59
    }
   },
   {
@@ -31351,6 +31646,42 @@
    }
   },
   {
+   "repo": "Snailclimb/guide-rpc-framework",
+   "url": "https://github.com/Snailclimb/guide-rpc-framework",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 4450,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Java",
+   "pushed_at": "2026-12-22",
+   "created_at": "2020-05-10",
+   "stars_per_day_lifetime": 1.84,
+   "topics": [
+    "completablefuture",
+    "distributed-systems",
+    "java",
+    "javaguide",
+    "load-balancing",
+    "nacos",
+    "netty",
+    "rpc",
+    "rpc-framework",
+    "serialization",
+    "service-discovery",
+    "spring"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-11-22",
+    "sort": "stars",
+    "query_breadth": 61,
+    "position": 28
+   }
+  },
+  {
    "repo": "NateBJones-Projects/OB1",
    "url": "https://github.com/NateBJones-Projects/OB1",
    "first_seen": "2026-08-14",
@@ -32829,6 +33160,34 @@
     "sort": "stars",
     "query_breadth": 8,
     "position": 2
+   }
+  },
+  {
+   "repo": "ginobefun/BestBlogs",
+   "url": "https://github.com/ginobefun/BestBlogs",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 4114,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-22",
+   "created_at": "2024-01-05",
+   "stars_per_day_lifetime": 3.8,
+   "topics": [
+    "ai",
+    "business",
+    "product",
+    "programming"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-11-22",
+    "sort": "stars",
+    "query_breadth": 61,
+    "position": 29
    }
   },
   {
@@ -34902,6 +35261,28 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 39
+   }
+  },
+  {
+   "repo": "Norman-bury/research-writing-skill",
+   "url": "https://github.com/Norman-bury/research-writing-skill",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 3809,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-03-04",
+   "stars_per_day_lifetime": 13.0,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 0
    }
   },
   {
@@ -43756,6 +44137,39 @@
    }
   },
   {
+   "repo": "video-db/call.md",
+   "url": "https://github.com/video-db/call.md",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 2724,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-02-25",
+   "stars_per_day_lifetime": 9.08,
+   "topics": [
+    "agentic-ai",
+    "agentic-workflow",
+    "ai",
+    "mcp",
+    "meeting",
+    "meeting-notes",
+    "note-taking",
+    "notes-app",
+    "skills"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 26
+   }
+  },
+  {
    "repo": "PenglongHuang/chinese-novelist-skill",
    "url": "https://github.com/PenglongHuang/chinese-novelist-skill",
    "first_seen": "2026-08-24",
@@ -50035,6 +50449,42 @@
    }
   },
   {
+   "repo": "Zen-Labs-Corp/hatamoto",
+   "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 2259,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-10-27",
+   "stars_per_day_lifetime": 40.34,
+   "topics": [
+    "aeo",
+    "api",
+    "cms",
+    "extism",
+    "geo",
+    "go",
+    "golang",
+    "headless-cms",
+    "htmx",
+    "mcp",
+    "mcp-server",
+    "open-source"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 58
+   }
+  },
+  {
    "repo": "Tiger3807861189/J-Space-Cognition-Suite-V3.6",
    "url": "https://github.com/Tiger3807861189/J-Space-Cognition-Suite-V3.6",
    "first_seen": "2026-08-19",
@@ -56161,6 +56611,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 89
+   }
+  },
+  {
+   "repo": "awslabs/cli-agent-orchestrator",
+   "url": "https://github.com/awslabs/cli-agent-orchestrator",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 2009,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-22",
+   "created_at": "2025-07-29",
+   "stars_per_day_lifetime": 3.93,
+   "topics": [
+    "agent-orchestration",
+    "ai-agents",
+    "ai-coding-assistant",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "copilot-cli",
+    "cursor-cli",
+    "developer-tools",
+    "hermes",
+    "kimi-cli",
+    "kiro"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 96
    }
   },
   {
@@ -63698,6 +64184,42 @@
    }
   },
   {
+   "repo": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 1318,
+   "license": "GPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Swift",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-12-16",
+   "stars_per_day_lifetime": 219.67,
+   "topics": [
+    "appkit",
+    "apple-intelligence",
+    "apple-maps",
+    "apple-news",
+    "apple-silicon",
+    "cat-app",
+    "chatgpt",
+    "claude",
+    "deepseek",
+    "gemini",
+    "icloud-private-relay",
+    "liquid-glass"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "大模型 in:name,description stars:>1000 pushed:>2026-11-22",
+    "sort": "stars",
+    "query_breadth": 61,
+    "position": 55
+   }
+  },
+  {
    "repo": "caol64/wenyan-mcp",
    "url": "https://github.com/caol64/wenyan-mcp",
    "first_seen": "2026-09-20",
@@ -66493,6 +67015,42 @@
    }
   },
   {
+   "repo": "rustyardorg/rustyard",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 1110,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-12-14",
+   "stars_per_day_lifetime": 138.75,
+   "topics": [
+    "ai-agents",
+    "app-store",
+    "cli",
+    "cross-platform",
+    "desktop-app",
+    "developer-tools",
+    "iced",
+    "linux",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 51
+   }
+  },
+  {
    "repo": "zepen/ai-lottery-sequence-model",
    "url": "https://github.com/zepen/ai-lottery-sequence-model",
    "first_seen": "2026-12-19",
@@ -66743,6 +67301,28 @@
     "sort": "updated",
     "query_breadth": 33,
     "position": 16
+   }
+  },
+  {
+   "repo": "igorsyrbu/openboard",
+   "url": "https://github.com/igorsyrbu/openboard",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 1101,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-12-04",
+   "stars_per_day_lifetime": 61.17,
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 56
    }
   },
   {
@@ -67615,6 +68195,42 @@
    }
   },
   {
+   "repo": "DevnorsAI/devnors-data-python",
+   "url": "https://github.com/DevnorsAI/devnors-data-python",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 1049,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-07-24",
+   "stars_per_day_lifetime": 6.95,
+   "topics": [
+    "ai-agents",
+    "api-client",
+    "case-law",
+    "china",
+    "chinese",
+    "company-data",
+    "data-api",
+    "due-diligence",
+    "gaokao",
+    "hs-code",
+    "law",
+    "legaltech"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 1
+   }
+  },
+  {
    "repo": "CTeX-org/ctex-kit",
    "url": "https://github.com/CTeX-org/ctex-kit",
    "first_seen": "2026-08-07",
@@ -68261,6 +68877,39 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 37
+   }
+  },
+  {
+   "repo": "fahniazz/shorts-studio-skills",
+   "url": "https://github.com/fahniazz/shorts-studio-skills",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 1020,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-11-18",
+   "stars_per_day_lifetime": 30.0,
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "gemini-cli",
+    "remotion",
+    "threejs",
+    "youtube-shorts"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 18
    }
   },
   {
@@ -70034,6 +70683,42 @@
     "sort": "stars",
     "query_breadth": 37,
     "position": 10
+   }
+  },
+  {
+   "repo": "DevnorsAI/devnors-data-mcp",
+   "url": "https://github.com/DevnorsAI/devnors-data-mcp",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 970,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-07-24",
+   "stars_per_day_lifetime": 6.42,
+   "topics": [
+    "ai-agents",
+    "case-law",
+    "china",
+    "chinese",
+    "chinese-law",
+    "company-data",
+    "due-diligence",
+    "fastmcp",
+    "gaokao",
+    "hs-code",
+    "legal-tech",
+    "llm"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 0
    }
   },
   {
@@ -75355,6 +76040,27 @@
    }
   },
   {
+   "repo": "ksimback/tech-debt-skill",
+   "url": "https://github.com/ksimback/tech-debt-skill",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 652,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-04-25",
+   "stars_per_day_lifetime": 2.71,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 56
+   }
+  },
+  {
    "repo": "shanleiguang/vYinn",
    "url": "https://github.com/shanleiguang/vYinn",
    "first_seen": "2026-07-26",
@@ -77972,6 +78678,28 @@
     "sort": "stars",
     "query_breadth": 12,
     "position": 6
+   }
+  },
+  {
+   "repo": "trailofbits/skills-curated",
+   "url": "https://github.com/trailofbits/skills-curated",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 557,
+   "license": "CC-BY-SA-4.0",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-02-06",
+   "stars_per_day_lifetime": 1.75,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 72
    }
   },
   {
@@ -81724,6 +82452,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 27
+   }
+  },
+  {
+   "repo": "EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library",
+   "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 487,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-02-27",
+   "stars_per_day_lifetime": 1.63,
+   "topics": [
+    "ai-image-generation",
+    "awesome-list",
+    "awesome-lists",
+    "evolink",
+    "generative-ai",
+    "image-prompts",
+    "image-to-image",
+    "nano-banana-2",
+    "nano-banana-3",
+    "nano-banana-3-api",
+    "nano-banana-3-beta",
+    "nano-banana-3-live2d"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "prompts in:name stars:>300 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 32,
+    "position": 3
    }
   },
   {
@@ -88941,6 +89705,41 @@
    }
   },
   {
+   "repo": "xing653245/BJX-WeCom-API",
+   "url": "https://github.com/xing653245/BJX-WeCom-API",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 331,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-01-14",
+   "stars_per_day_lifetime": 0.97,
+   "topics": [
+    "ai-customer-service",
+    "automation",
+    "enterprise-wechat",
+    "hook-framework",
+    "ipad-protocol",
+    "webhook",
+    "websocket",
+    "wechat-robot",
+    "wechat-work",
+    "wecom",
+    "wecom-api",
+    "wecom-bot"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "免费 API in:name,description stars:>100 pushed:>2026-09-23",
+    "sort": "stars",
+    "query_breadth": 47,
+    "position": 24
+   }
+  },
+  {
    "repo": "yushui2022/MathModel-Skill",
    "url": "https://github.com/yushui2022/MathModel-Skill",
    "first_seen": "2026-09-02",
@@ -95848,6 +96647,41 @@
    }
   },
   {
+   "repo": "lingdongbudong/Comfyui-K2-Editorial",
+   "url": "https://github.com/lingdongbudong/Comfyui-K2-Editorial",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 244,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-18",
+   "created_at": "2026-11-14",
+   "stars_per_day_lifetime": 6.42,
+   "topics": [
+    "chinese",
+    "comfyui",
+    "comfyui-custom-node",
+    "comfyui-nodes",
+    "krea2",
+    "no-dependencies",
+    "offline",
+    "prompt-engineering",
+    "prompt-generator",
+    "python",
+    "text-to-image"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-23",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 98
+   }
+  },
+  {
    "repo": "momozi1996/awesome-gpt-6.3-astra-games",
    "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games",
    "first_seen": "2026-12-21",
@@ -99227,6 +100061,36 @@
    }
   },
   {
+   "repo": "mcncarl/yichen-research-skill",
+   "url": "https://github.com/mcncarl/yichen-research-skill",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 217,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-22",
+   "created_at": "2026-12-11",
+   "stars_per_day_lifetime": 19.73,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "social-media",
+    "social-media-analysis",
+    "socialbatchapi"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-22",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 24
+   }
+  },
+  {
    "repo": "op7418/guizang-yingzao-skill",
    "url": "https://github.com/op7418/guizang-yingzao-skill",
    "first_seen": "2026-09-04",
@@ -100310,6 +101174,39 @@
     "sort": "stars",
     "query_breadth": 34,
     "position": 22
+   }
+  },
+  {
+   "repo": "jhihhe/Doula-Douyin-LSPosed",
+   "url": "https://github.com/jhihhe/Doula-Douyin-LSPosed",
+   "first_seen": "2026-12-22",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-22",
+   "stars": 212,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-10-04",
+   "stars_per_day_lifetime": 2.68,
+   "topics": [
+    "android",
+    "doula",
+    "douyin",
+    "douyin-module",
+    "gesture-controls",
+    "lsposed",
+    "ui-customization",
+    "video-filter",
+    "xposed",
+    "xposed-module"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "免费 API in:name,description stars:>100 pushed:>2026-09-23",
+    "sort": "stars",
+    "query_breadth": 47,
+    "position": 35
    }
   },
   {
@@ -117038,7 +117935,7 @@
    }
   }
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "status_enum": [
   "pending",
   "debated",
