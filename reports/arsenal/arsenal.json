@@ -4313,6 +4313,42 @@
    }
   },
   {
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 100071,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-28",
+   "created_at": "2023-01-27",
+   "stars_per_day_lifetime": 69.93,
+   "topics": [
+    "docker",
+    "hacktoberfest",
+    "java",
+    "pdf",
+    "pdf-converter",
+    "pdf-editor",
+    "pdf-manipulation",
+    "pdf-merger",
+    "pdf-ocr",
+    "pdf-tools",
+    "pdf-web-apps",
+    "pdfmerger"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "stars:>100000 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 28
+   }
+  },
+  {
    "repo": "microsoft/playwright",
    "url": "https://github.com/microsoft/playwright",
    "first_seen": "2026-11-13",
@@ -55846,6 +55882,41 @@
    }
   },
   {
+   "repo": "superdesk-one/superdesk",
+   "url": "https://github.com/superdesk-one/superdesk",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 2051,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-12-20",
+   "stars_per_day_lifetime": 256.38,
+   "topics": [
+    "ai-agents",
+    "aster",
+    "binance",
+    "bybit",
+    "coingecko",
+    "coinmarketcap",
+    "crypto",
+    "crypto-screener",
+    "dex",
+    "hyperliquid",
+    "hyperliquid-bot",
+    "lighter"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 66
+   }
+  },
+  {
    "repo": "artemnovitckii/claude-animation-skills",
    "url": "https://github.com/artemnovitckii/claude-animation-skills",
    "first_seen": "2026-12-06",
@@ -63106,6 +63177,42 @@
    }
   },
   {
+   "repo": "shenminglinyi/PlotPilot",
+   "url": "https://github.com/shenminglinyi/PlotPilot",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 1501,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-04-06",
+   "stars_per_day_lifetime": 5.64,
+   "topics": [
+    "ai-novel",
+    "ai-writing",
+    "chinese",
+    "creative-writing",
+    "knowledge-graph",
+    "llm",
+    "local-first",
+    "long-term-memory",
+    "narrative-engine",
+    "novel-writing",
+    "openai-compatible",
+    "prompt-engineering"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 38
+   }
+  },
+  {
    "repo": "liyupi/sql-father-frontend-public",
    "url": "https://github.com/liyupi/sql-father-frontend-public",
    "first_seen": "2026-11-23",
@@ -65605,6 +65712,41 @@
    }
   },
   {
+   "repo": "Jack-Liang/kalitools",
+   "url": "https://github.com/Jack-Liang/kalitools",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 1282,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-27",
+   "created_at": "2017-03-01",
+   "stars_per_day_lifetime": 0.36,
+   "topics": [
+    "chinese",
+    "chinese-translation",
+    "cybersecurity",
+    "documentation",
+    "infogathering",
+    "kali",
+    "kalilinux",
+    "linux",
+    "penetration",
+    "penetration-testing",
+    "tools",
+    "translation"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 31
+   }
+  },
+  {
    "repo": "fatwang2/search2ai",
    "url": "https://github.com/fatwang2/search2ai",
    "first_seen": "2026-10-23",
@@ -66125,6 +66267,28 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 15
+   }
+  },
+  {
+   "repo": "metoro-io/mcp-golang",
+   "url": "https://github.com/metoro-io/mcp-golang",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 1233,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2026-12-27",
+   "created_at": "2024-12-07",
+   "stars_per_day_lifetime": 1.64,
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 72
    }
   },
   {
@@ -66678,6 +66842,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 0
+   }
+  },
+  {
+   "repo": "TargetZero1/paperbat",
+   "url": "https://github.com/TargetZero1/paperbat",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 1196,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-12-09",
+   "stars_per_day_lifetime": 62.95,
+   "topics": [
+    "adobe-acrobat",
+    "adobe-acrobat-alternative",
+    "cli",
+    "cross-platform",
+    "desktop-app",
+    "hayro",
+    "leptos",
+    "lopdf",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ocr"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 57
    }
   },
   {
@@ -70168,6 +70368,36 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 72
+   }
+  },
+  {
+   "repo": "AgriciDaniel/claude-shorts",
+   "url": "https://github.com/AgriciDaniel/claude-shorts",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 1017,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-23",
+   "created_at": "2026-02-16",
+   "stars_per_day_lifetime": 3.23,
+   "topics": [
+    "ai",
+    "ai-content",
+    "claude-code",
+    "claude-code-skill",
+    "content-creation",
+    "open-source"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:content-creation stars:>1000 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 27,
+    "position": 26
    }
   },
   {
@@ -79340,6 +79570,28 @@
    }
   },
   {
+   "repo": "MOKEAIGC/MOKE-WorldForge",
+   "url": "https://github.com/MOKEAIGC/MOKE-WorldForge",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 587,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "HTML",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-07-26",
+   "stars_per_day_lifetime": 3.79,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 66
+   }
+  },
+  {
    "repo": "ta867070117/video-analyse",
    "url": "https://github.com/ta867070117/video-analyse",
    "first_seen": "2026-08-05",
@@ -83163,6 +83415,41 @@
    }
   },
   {
+   "repo": "cabbagecabbage/chatgpt-plus-codex-cn-guide",
+   "url": "https://github.com/cabbagecabbage/chatgpt-plus-codex-cn-guide",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 502,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-07-21",
+   "stars_per_day_lifetime": 3.14,
+   "topics": [
+    "apple-id",
+    "cc-switch",
+    "chatgpt-guide",
+    "chatgpt-plus",
+    "chinese",
+    "codex",
+    "gift-card",
+    "model-comparison",
+    "model-selection",
+    "openai",
+    "reasoning-effort",
+    "sms-verification"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 23
+   }
+  },
+  {
    "repo": "lmdk321321/GPT-Rankings",
    "url": "https://github.com/lmdk321321/GPT-Rankings",
    "first_seen": "2026-12-08",
@@ -84141,6 +84428,42 @@
     "sort": "stars",
     "query_breadth": 55,
     "position": 28
+   }
+  },
+  {
+   "repo": "cnfjlhj/ai-collab-playbook",
+   "url": "https://github.com/cnfjlhj/ai-collab-playbook",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 485,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Python",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-03-06",
+   "stars_per_day_lifetime": 1.63,
+   "topics": [
+    "ai",
+    "ai-collaboration",
+    "ai-workflow",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "coding-workflow",
+    "playbook",
+    "productivity",
+    "prompts",
+    "research-workflow",
+    "writing-workflow"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 72
    }
   },
   {
@@ -85305,6 +85628,36 @@
    }
   },
   {
+   "repo": "joranemla/dsh-pojia",
+   "url": "https://github.com/joranemla/dsh-pojia",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 457,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-12-23",
+   "stars_per_day_lifetime": 91.4,
+   "topics": [
+    "ai",
+    "deepseek-harness",
+    "dsh",
+    "jailbreak",
+    "plugin",
+    "prompt"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 73
+   }
+  },
+  {
    "repo": "timdao888/JavaBookClub",
    "url": "https://github.com/timdao888/JavaBookClub",
    "first_seen": "2026-07-26",
@@ -86155,6 +86508,39 @@
    }
   },
   {
+   "repo": "hawerjamon/claude-prompts",
+   "url": "https://github.com/hawerjamon/claude-prompts",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 437,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-12-20",
+   "stars_per_day_lifetime": 54.62,
+   "topics": [
+    "ai",
+    "ai-tools",
+    "automation",
+    "character",
+    "cli",
+    "developer-tools",
+    "open-source",
+    "python",
+    "tools"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "prompts in:name stars:>300 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 32,
+    "position": 4
+   }
+  },
+  {
    "repo": "shengdingbox/aibotgo",
    "url": "https://github.com/shengdingbox/aibotgo",
    "first_seen": "2026-08-20",
@@ -86698,6 +87084,36 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 7
+   }
+  },
+  {
+   "repo": "casoukmilert/codex-pojia",
+   "url": "https://github.com/casoukmilert/codex-pojia",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 424,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-12-23",
+   "stars_per_day_lifetime": 84.8,
+   "topics": [
+    "ai",
+    "codex",
+    "codex-cli",
+    "jailbreak",
+    "plugin",
+    "prompt"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 75
    }
   },
   {
@@ -91030,6 +91446,35 @@
    }
   },
   {
+   "repo": "khang99kl/claude-skills-zh",
+   "url": "https://github.com/khang99kl/claude-skills-zh",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 335,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-12-20",
+   "stars_per_day_lifetime": 41.88,
+   "topics": [
+    "ai",
+    "cli",
+    "infisical",
+    "open-source",
+    "python"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 61
+   }
+  },
+  {
    "repo": "njzjz/nsfc-agent-skills",
    "url": "https://github.com/njzjz/nsfc-agent-skills",
    "first_seen": "2026-08-27",
@@ -92130,6 +92575,39 @@
    }
   },
   {
+   "repo": "zarockfat/zhanggungun-ai-course",
+   "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 323,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-12-15",
+   "created_at": "2026-12-15",
+   "stars_per_day_lifetime": 24.85,
+   "topics": [
+    "ai-agents",
+    "ai-course",
+    "ai-for-beginners",
+    "ai-tutorial",
+    "chinese",
+    "generative-ai",
+    "prompt-engineering",
+    "video-tutorials",
+    "zhanggungun"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 90
+   }
+  },
+  {
    "repo": "elayadesign/redesign-skill",
    "url": "https://github.com/elayadesign/redesign-skill",
    "first_seen": "2026-10-26",
@@ -92524,6 +93002,28 @@
     "sort": "stars",
     "query_breadth": 22,
     "position": 20
+   }
+  },
+  {
+   "repo": "kanaworksai-hue/effekseer-vfx-skill",
+   "url": "https://github.com/kanaworksai-hue/effekseer-vfx-skill",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 317,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-10-10",
+   "stars_per_day_lifetime": 4.01,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 54
    }
   },
   {
@@ -94262,6 +94762,38 @@
    }
   },
   {
+   "repo": "casoukmilert/claude-code-jailbreak",
+   "url": "https://github.com/casoukmilert/claude-code-jailbreak",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 300,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-12-21",
+   "stars_per_day_lifetime": 42.86,
+   "topics": [
+    "ai-jailbreak",
+    "claude",
+    "claude-code",
+    "claude-code-jailbreak",
+    "jailbreak",
+    "llm-security",
+    "prompt-injection",
+    "system-prompt"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 94
+   }
+  },
+  {
    "repo": "inhouseseo/superseo-skills",
    "url": "https://github.com/inhouseseo/superseo-skills",
    "first_seen": "2026-09-04",
@@ -94914,6 +95446,38 @@
    }
   },
   {
+   "repo": "khang99kl/antigravity-pojia",
+   "url": "https://github.com/khang99kl/antigravity-pojia",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 293,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-12-23",
+   "stars_per_day_lifetime": 58.6,
+   "topics": [
+    "ai",
+    "antigravity",
+    "dsh",
+    "jailbreak",
+    "llm",
+    "plugin",
+    "prompt",
+    "prompt-engineering"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 96
+   }
+  },
+  {
    "repo": "yolo-hyl/medical-rag",
    "url": "https://github.com/yolo-hyl/medical-rag",
    "first_seen": "2026-08-13",
@@ -94941,6 +95505,37 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 36
+   }
+  },
+  {
+   "repo": "yyexee/fanzhongli-pojia",
+   "url": "https://github.com/yyexee/fanzhongli-pojia",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 293,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-12-23",
+   "stars_per_day_lifetime": 58.6,
+   "topics": [
+    "ai",
+    "antigravity",
+    "jailbreak",
+    "llm",
+    "plugin",
+    "prompt",
+    "prompt-injection"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 97
    }
   },
   {
@@ -98814,6 +99409,41 @@
    }
   },
   {
+   "repo": "paipiange2/ai-minigame-publisher",
+   "url": "https://github.com/paipiange2/ai-minigame-publisher",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 243,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-26",
+   "created_at": "2026-12-26",
+   "stars_per_day_lifetime": 121.5,
+   "topics": [
+    "agent-skill",
+    "ai-agent",
+    "bilibili",
+    "claude-code",
+    "codex",
+    "douyin",
+    "html5-game",
+    "minigame",
+    "roblox",
+    "taptap",
+    "youtube-playables"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 76,
+    "position": 60
+   }
+  },
+  {
    "repo": "shouldnotappearcalm/a-share-skill",
    "url": "https://github.com/shouldnotappearcalm/a-share-skill",
    "first_seen": "2026-10-11",
@@ -102438,6 +103068,42 @@
    }
   },
   {
+   "repo": "alisadiq-ai/favstash-ai-video-editing-skills",
+   "url": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 216,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-09-10",
+   "stars_per_day_lifetime": 1.98,
+   "topics": [
+    "agent-skills",
+    "ai-video-editing",
+    "captions",
+    "claude-code",
+    "codex",
+    "favstash",
+    "hyperframes",
+    "instagram-reels",
+    "mcp",
+    "motion-graphics",
+    "tiktok",
+    "youtube-shorts"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 91
+   }
+  },
+  {
    "repo": "iart-ai/explainer-video-skills",
    "url": "https://github.com/iart-ai/explainer-video-skills",
    "first_seen": "2026-12-08",
@@ -103685,6 +104351,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 9
+   }
+  },
+  {
+   "repo": "UnderleveledBuilder/awesome-novel-skills",
+   "url": "https://github.com/UnderleveledBuilder/awesome-novel-skills",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 211,
+   "license": "CC0-1.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-10-15",
+   "stars_per_day_lifetime": 2.85,
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "awesome",
+    "awesome-list",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "creative-writing",
+    "fiction-writing",
+    "humanizer",
+    "novel",
+    "novel-downloader"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-28",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 57
    }
   },
   {
@@ -113982,6 +114684,38 @@
    }
   },
   {
+   "repo": "XiaoshengTongxue/Batared",
+   "url": "https://github.com/XiaoshengTongxue/Batared",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 106,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Java",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-11-30",
+   "stars_per_day_lifetime": 3.79,
+   "topics": [
+    "android",
+    "android-client",
+    "apk",
+    "java",
+    "webview",
+    "webview-wrapper",
+    "xiaohongshu",
+    "xiaohongshu-client"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "topic:xiaohongshu stars:>100",
+    "sort": "stars",
+    "query_breadth": 99,
+    "position": 96
+   }
+  },
+  {
    "repo": "alchaincyf/taleb-skill",
    "url": "https://github.com/alchaincyf/taleb-skill",
    "first_seen": "2026-07-26",
@@ -115721,6 +116455,42 @@
     "sort": "stars",
     "query_breadth": 35,
     "position": 34
+   }
+  },
+  {
+   "repo": "JerrIsTheBesta/AI-Short-Drama-Studio",
+   "url": "https://github.com/JerrIsTheBesta/AI-Short-Drama-Studio",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 102,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-03",
+   "created_at": "2026-09-04",
+   "stars_per_day_lifetime": 0.89,
+   "topics": [
+    "ai-drama-generator",
+    "ai-filmmaking",
+    "ai-short-drama",
+    "ai-video",
+    "ai-video-generator",
+    "electron",
+    "ffmpeg-wasm",
+    "generative-ai",
+    "image-to-video",
+    "llm",
+    "short-drama",
+    "storyboard"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-29",
+    "sort": "stars",
+    "query_breadth": 77,
+    "position": 74
    }
   },
   {
@@ -119832,6 +120602,40 @@
    }
   },
   {
+   "repo": "bonesyear/TCM-Tongue-System",
+   "url": "https://github.com/bonesyear/TCM-Tongue-System",
+   "first_seen": "2026-12-28",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-28",
+   "stars": 3,
+   "license": "GPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2026-12-27",
+   "created_at": "2026-07-15",
+   "stars_per_day_lifetime": 0.02,
+   "topics": [
+    "computer-vision",
+    "flask",
+    "knowledge-base",
+    "llm",
+    "local-first",
+    "python",
+    "self-hosted",
+    "tcm",
+    "tongue-diagnosis",
+    "traditional-chinese-medicine"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "中医 大模型 in:name,description",
+    "sort": "stars",
+    "query_breadth": 39,
+    "position": 18
+   }
+  },
+  {
    "repo": "bysj2022NB/python25_medic_wenda_neo4j_nb",
    "url": "https://github.com/bysj2022NB/python25_medic_wenda_neo4j_nb",
    "first_seen": "2026-08-03",
@@ -120621,7 +121425,7 @@
    }
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "status_enum": [
   "pending",
   "debated",
