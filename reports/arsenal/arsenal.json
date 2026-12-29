@@ -15363,6 +15363,34 @@
    }
   },
   {
+   "repo": "rShetty/awesome-podcasts",
+   "url": "https://github.com/rShetty/awesome-podcasts",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 13179,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-29",
+   "created_at": "2018-03-23",
+   "stars_per_day_lifetime": 4.11,
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "awesome-lists",
+    "podcast",
+    "software"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "awesome in:name stars:>2000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 17
+   }
+  },
+  {
    "repo": "rigtorp/awesome-modern-cpp",
    "url": "https://github.com/rigtorp/awesome-modern-cpp",
    "first_seen": "2026-10-05",
@@ -16640,6 +16668,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 18
+   }
+  },
+  {
+   "repo": "Albert-Weasker/niubigeo",
+   "url": "https://github.com/Albert-Weasker/niubigeo",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 11521,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-28",
+   "created_at": "2026-09-03",
+   "stars_per_day_lifetime": 98.47,
+   "topics": [
+    "aeo",
+    "ai-search",
+    "ai-search-visibility",
+    "ai-visibility",
+    "brand-monitoring",
+    "chatgpt-seo",
+    "cli",
+    "generative-engine-optimization",
+    "geo",
+    "geo-cli",
+    "geo-tool",
+    "github-action"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-11-29",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 54
    }
   },
   {
@@ -30730,6 +30794,41 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 97
+   }
+  },
+  {
+   "repo": "FujiwaraChoki/supoclip",
+   "url": "https://github.com/FujiwaraChoki/supoclip",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 4663,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-29",
+   "created_at": "2025-07-28",
+   "stars_per_day_lifetime": 8.98,
+   "topics": [
+    "ai-video-clipper",
+    "mcp-server",
+    "ollama",
+    "opusclip-alternative",
+    "podcast-clips",
+    "reels",
+    "self-hosted",
+    "tiktok",
+    "video-clipping",
+    "whisper",
+    "youtube-shorts"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 30
    }
   },
   {
@@ -47442,6 +47541,42 @@
    }
   },
   {
+   "repo": "converge-ai-labs/agent-foundation",
+   "url": "https://github.com/converge-ai-labs/agent-foundation",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 2505,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-08-18",
+   "stars_per_day_lifetime": 18.83,
+   "topics": [
+    "a13n",
+    "acp",
+    "agent",
+    "agent-sandbox",
+    "ai-agents",
+    "docker",
+    "harness",
+    "helm",
+    "kubernetes",
+    "managed-agents",
+    "mcp",
+    "python"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 91
+   }
+  },
+  {
    "repo": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
    "first_seen": "2026-12-21",
@@ -50986,6 +51121,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 25
+   }
+  },
+  {
+   "repo": "postalsys/emailengine",
+   "url": "https://github.com/postalsys/emailengine",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 2264,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-29",
+   "created_at": "2020-02-28",
+   "stars_per_day_lifetime": 0.91,
+   "topics": [
+    "ai-agents",
+    "caldav",
+    "calendar-api",
+    "email-api",
+    "email-integration",
+    "gmail-api",
+    "imap",
+    "mcp",
+    "mcp-server",
+    "microsoft-graph",
+    "nodejs",
+    "oauth2"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 84
    }
   },
   {
@@ -57576,6 +57747,41 @@
    }
   },
   {
+   "repo": "google/agentmesh",
+   "url": "https://github.com/google/agentmesh",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 2009,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-04-21",
+   "stars_per_day_lifetime": 7.97,
+   "topics": [
+    "a2a",
+    "a2a-protocol",
+    "agent-mesh",
+    "agentic-ai",
+    "inference",
+    "mcp",
+    "mesh",
+    "mesh-network",
+    "network-security",
+    "networking-ai",
+    "p2p-network"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 46
+   }
+  },
+  {
    "repo": "pAulseperformance/awesome-pinescript",
    "url": "https://github.com/pAulseperformance/awesome-pinescript",
    "first_seen": "2026-12-01",
@@ -60340,6 +60546,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 22
+   }
+  },
+  {
+   "repo": "HaD0Yun/CozyClay",
+   "url": "https://github.com/HaD0Yun/CozyClay",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 1811,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-07-28",
+   "stars_per_day_lifetime": 11.76,
+   "topics": [
+    "3d",
+    "3d-animation",
+    "ai",
+    "ai-video",
+    "animation",
+    "blender",
+    "camera-control",
+    "llm-agent",
+    "motion-generation",
+    "previs",
+    "previsualization",
+    "previz"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 43
    }
   },
   {
@@ -77442,6 +77684,42 @@
    }
   },
   {
+   "repo": "gangz1o/clash4docker",
+   "url": "https://github.com/gangz1o/clash4docker",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 663,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-01-21",
+   "stars_per_day_lifetime": 1.94,
+   "topics": [
+    "clash",
+    "docker",
+    "glash",
+    "golang",
+    "luci",
+    "mihomo",
+    "nas",
+    "openwrt",
+    "proxy",
+    "tproxy",
+    "transparent-proxy",
+    "tun"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "智能体 in:name,description stars:>200",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 97
+   }
+  },
+  {
    "repo": "staruhub/ClaudeSkills",
    "url": "https://github.com/staruhub/ClaudeSkills",
    "first_seen": "2026-08-09",
@@ -77999,6 +78277,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 75
+   }
+  },
+  {
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 640,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-12-28",
+   "stars_per_day_lifetime": 640.0,
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "humanizer",
+    "indonesian",
+    "mandarin",
+    "mcp",
+    "multilingual"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese stars:>500 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 0
    }
   },
   {
@@ -93859,6 +94173,41 @@
    }
   },
   {
+   "repo": "jqy-yo/awesome-gpt-image-2-prompts",
+   "url": "https://github.com/jqy-yo/awesome-gpt-image-2-prompts",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 306,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-07",
+   "created_at": "2026-10-21",
+   "stars_per_day_lifetime": 4.43,
+   "topics": [
+    "ai-art",
+    "ai-image",
+    "awesome",
+    "free-video-generator",
+    "gpt-image-2",
+    "image-generation",
+    "nano-banana",
+    "nano-banana-pro",
+    "prompt-engineering",
+    "prompts",
+    "seedream"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "prompts in:name stars:>300 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 33,
+    "position": 31
+   }
+  },
+  {
    "repo": "xiaomaoJT/TgBot",
    "url": "https://github.com/xiaomaoJT/TgBot",
    "first_seen": "2026-10-06",
@@ -94479,6 +94828,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 14
+   }
+  },
+  {
+   "repo": "DemonGatanjieu/Anomalous_Model_Browser",
+   "url": "https://github.com/DemonGatanjieu/Anomalous_Model_Browser",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 301,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-06-02",
+   "stars_per_day_lifetime": 1.43,
+   "topics": [
+    "civitai",
+    "comfyui",
+    "comfyui-extension",
+    "comfyui-manager",
+    "controlnet",
+    "flux",
+    "image-gallery",
+    "lora",
+    "mcp",
+    "model-manager",
+    "openpose",
+    "prompt-editor"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-09-30",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 96
    }
   },
   {
@@ -97135,6 +97520,38 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 93
+   }
+  },
+  {
+   "repo": "bitget-wallet-ai-lab/bitget-wallet-skill",
+   "url": "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 268,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-02-26",
+   "stars_per_day_lifetime": 0.88,
+   "topics": [
+    "ai-agent",
+    "bitget-wallet",
+    "cross-chain",
+    "defi",
+    "eip-7702",
+    "gasless",
+    "swap",
+    "web3"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-11-29",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 53
    }
   },
   {
@@ -108794,6 +109211,28 @@
    }
   },
   {
+   "repo": "erduo1998-cell/agent-motion",
+   "url": "https://github.com/erduo1998-cell/agent-motion",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 198,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "lang": "Python",
+   "pushed_at": "2026-12-29",
+   "created_at": "2026-09-19",
+   "stars_per_day_lifetime": 1.96,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-30",
+    "sort": "stars",
+    "query_breadth": 78,
+    "position": 52
+   }
+  },
+  {
    "repo": "Real-TomHy/ChineseMedicalQA",
    "url": "https://github.com/Real-TomHy/ChineseMedicalQA",
    "first_seen": "2026-08-14",
@@ -116458,6 +116897,28 @@
    }
   },
   {
+   "repo": "HFPlayAI/HuangguoAPP",
+   "url": "https://github.com/HFPlayAI/HuangguoAPP",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 102,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Java",
+   "pushed_at": "2026-12-15",
+   "created_at": "2026-11-27",
+   "stars_per_day_lifetime": 3.19,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "自动 发布 in:name,description stars:>100 pushed:>2026-09-30",
+    "sort": "stars",
+    "query_breadth": 33,
+    "position": 32
+   }
+  },
+  {
    "repo": "JerrIsTheBesta/AI-Short-Drama-Studio",
    "url": "https://github.com/JerrIsTheBesta/AI-Short-Drama-Studio",
    "first_seen": "2026-12-28",
@@ -116713,6 +117174,28 @@
     "sort": "stars",
     "query_breadth": 92,
     "position": 89
+   }
+  },
+  {
+   "repo": "hahaxiang27/helans-douyin",
+   "url": "https://github.com/hahaxiang27/helans-douyin",
+   "first_seen": "2026-12-29",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2026-12-29",
+   "stars": 102,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-21",
+   "created_at": "2026-12-21",
+   "stars_per_day_lifetime": 12.75,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "短视频 in:name,description stars:>100 pushed:>2026-09-30",
+    "sort": "stars",
+    "query_breadth": 78,
+    "position": 76
    }
   },
   {
@@ -121425,7 +121908,7 @@
    }
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "status_enum": [
   "pending",
   "debated",
