@@ -7330,6 +7330,42 @@
    }
   },
   {
+   "repo": "babysor/UniversalThroat",
+   "url": "https://github.com/babysor/UniversalThroat",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 36847,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2027-01-01",
+   "created_at": "2021-08-07",
+   "stars_per_day_lifetime": 18.68,
+   "topics": [
+    "audio",
+    "beatbox",
+    "bioacoustics",
+    "browser",
+    "dsp",
+    "fdtd",
+    "mcp-server",
+    "offline",
+    "openai-compatible",
+    "physical-ai",
+    "physics-simulation",
+    "rust"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-12-02",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 13
+   }
+  },
+  {
    "repo": "veggiemonk/awesome-docker",
    "url": "https://github.com/veggiemonk/awesome-docker",
    "first_seen": "2026-08-19",
@@ -13829,6 +13865,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 36
+   }
+  },
+  {
+   "repo": "fish2018/pansou",
+   "url": "https://github.com/fish2018/pansou",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 15827,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2026-12-31",
+   "created_at": "2025-07-10",
+   "stars_per_day_lifetime": 29.31,
+   "topics": [
+    "aggregator",
+    "async",
+    "cloud-drive",
+    "docker",
+    "high-performance",
+    "link-checker",
+    "media-tags",
+    "netdisk",
+    "pansou",
+    "plugin-system",
+    "resource-search",
+    "rest-api"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "智能体 in:name,description stars:>200",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 8
    }
   },
   {
@@ -53360,6 +53432,42 @@
    }
   },
   {
+   "repo": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 2161,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-12-29",
+   "stars_per_day_lifetime": 720.33,
+   "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "cursor",
+    "desktop-app",
+    "electron",
+    "google-flow",
+    "image-generation",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "rest-api"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-12-02",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 88
+   }
+  },
+  {
    "repo": "openmedlab/Awesome-Medical-Dataset",
    "url": "https://github.com/openmedlab/Awesome-Medical-Dataset",
    "first_seen": "2026-10-04",
@@ -70687,6 +70795,42 @@
    }
   },
   {
+   "repo": "zj-unicom-ai/UniEmployee",
+   "url": "https://github.com/zj-unicom-ai/UniEmployee",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 1041,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-08-14",
+   "stars_per_day_lifetime": 7.44,
+   "topics": [
+    "agent-orchestration",
+    "ai-agent",
+    "ai-employee",
+    "ai-platform",
+    "business-process",
+    "desktop-app",
+    "digital-employee",
+    "digital-workforce",
+    "enterprise-agents",
+    "enterprise-ai",
+    "fastapi",
+    "human-in-the-loop"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "数字人 in:name,description stars:>100 pushed:>2026-10-03",
+    "sort": "stars",
+    "query_breadth": 50,
+    "position": 10
+   }
+  },
+  {
    "repo": "SCIR-HI/Med-ChatGLM",
    "url": "https://github.com/SCIR-HI/Med-ChatGLM",
    "first_seen": "2026-08-12",
@@ -80437,6 +80581,41 @@
    }
   },
   {
+   "repo": "paipiange2/easygame",
+   "url": "https://github.com/paipiange2/easygame",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 586,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-12-26",
+   "stars_per_day_lifetime": 97.67,
+   "topics": [
+    "agent-skill",
+    "ai-agent",
+    "bilibili",
+    "claude-code",
+    "codex",
+    "douyin",
+    "html5-game",
+    "minigame",
+    "roblox",
+    "taptap",
+    "youtube-playables"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 73,
+    "position": 46
+   }
+  },
+  {
    "repo": "ta867070117/video-analyse",
    "url": "https://github.com/ta867070117/video-analyse",
    "first_seen": "2026-08-05",
@@ -87300,6 +87479,34 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 85
+   }
+  },
+  {
+   "repo": "zeeekh35k/ai-jailbreak",
+   "url": "https://github.com/zeeekh35k/ai-jailbreak",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 443,
+   "license": "NOASSERTION",
+   "license_family": "unknown",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-12-13",
+   "stars_per_day_lifetime": 23.32,
+   "topics": [
+    "ai",
+    "cli",
+    "moli",
+    "open-source",
+    "python"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-10-03",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 73
    }
   },
   {
@@ -95550,6 +95757,27 @@
    }
   },
   {
+   "repo": "GTM-Strategist/gtm-strategist-skills",
+   "url": "https://github.com/GTM-Strategist/gtm-strategist-skills",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 301,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-03-12",
+   "stars_per_day_lifetime": 1.02,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-12-02",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 1
+   }
+  },
+  {
    "repo": "Gloriagroup/prometheus-prompts",
    "url": "https://github.com/Gloriagroup/prometheus-prompts",
    "first_seen": "2026-12-26",
@@ -95583,6 +95811,34 @@
     "sort": "updated",
     "query_breadth": 34,
     "position": 8
+   }
+  },
+  {
+   "repo": "Jasper1277/muse-video-replica",
+   "url": "https://github.com/Jasper1277/muse-video-replica",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 301,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-13",
+   "created_at": "2026-12-13",
+   "stars_per_day_lifetime": 15.84,
+   "topics": [
+    "agent-skill",
+    "ai-video",
+    "meta-muse",
+    "prompt-engineering",
+    "video-generation"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-10-03",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 96
    }
   },
   {
@@ -97903,6 +98159,27 @@
     "sort": "stars",
     "query_breadth": 28,
     "position": 15
+   }
+  },
+  {
+   "repo": "aaron-he-zhu/seo-geo-claude-skills",
+   "url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 273,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-31",
+   "created_at": "2026-06-28",
+   "stars_per_day_lifetime": 1.46,
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-12-02",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 99
    }
   },
   {
@@ -100341,6 +100618,42 @@
    }
   },
   {
+   "repo": "cuellarfr/design-skills",
+   "url": "https://github.com/cuellarfr/design-skills",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 245,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "HTML",
+   "pushed_at": "2026-12-31",
+   "created_at": "2026-03-19",
+   "stars_per_day_lifetime": 0.85,
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "design",
+    "design-critique",
+    "design-systems",
+    "grok-build",
+    "interaction-design"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-12-02",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 36
+   }
+  },
+  {
    "repo": "referodesign/refero_skill",
    "url": "https://github.com/referodesign/refero_skill",
    "first_seen": "2026-09-06",
@@ -101727,6 +102040,31 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 28
+   }
+  },
+  {
+   "repo": "LichAmnesia/lich-skills",
+   "url": "https://github.com/LichAmnesia/lich-skills",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 233,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "TypeScript",
+   "pushed_at": "2026-12-31",
+   "created_at": "2026-04-11",
+   "stars_per_day_lifetime": 0.88,
+   "topics": [
+    "gemini-cli-extension"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-12-02",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 53
    }
   },
   {
@@ -113719,6 +114057,27 @@
    }
   },
   {
+   "repo": "lonely-dance-lab/digital-human-real-skill",
+   "url": "https://github.com/lonely-dance-lab/digital-human-real-skill",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 126,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2026-12-24",
+   "created_at": "2026-12-24",
+   "stars_per_day_lifetime": 15.75,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "数字人 in:name,description stars:>100 pushed:>2026-10-03",
+    "sort": "stars",
+    "query_breadth": 50,
+    "position": 37
+   }
+  },
+  {
    "repo": "lucky-Luor/bilibili-douyin-notes",
    "url": "https://github.com/lucky-Luor/bilibili-douyin-notes",
    "first_seen": "2026-10-20",
@@ -114771,6 +115130,42 @@
     "sort": "stars",
     "query_breadth": 30,
     "position": 28
+   }
+  },
+  {
+   "repo": "3441293738/xhs-doc-V9.57.0",
+   "url": "https://github.com/3441293738/xhs-doc-V9.57.0",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 113,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2026-12-30",
+   "created_at": "2026-12-30",
+   "stars_per_day_lifetime": 56.5,
+   "topics": [
+    "android-reverse-engineering",
+    "cryptography",
+    "device-fingerprint",
+    "ecdh",
+    "flask",
+    "protobuf",
+    "protocol-analysis",
+    "pure-python",
+    "python",
+    "rednote",
+    "reverse-engineering",
+    "web-console"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "topic:xiaohongshu stars:>100",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 95
    }
   },
   {
@@ -119001,6 +119396,37 @@
    }
   },
   {
+   "repo": "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
+   "url": "https://github.com/alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
+   "first_seen": "2027-01-01",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-01",
+   "stars": 101,
+   "license": "NONE",
+   "license_family": "none",
+   "pushed_at": "2026-12-10",
+   "created_at": "2026-12-10",
+   "stars_per_day_lifetime": 4.59,
+   "topics": [
+    "ai",
+    "coregold",
+    "saas",
+    "spotify",
+    "ustd",
+    "vcc",
+    "visa",
+    "yotube"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "数字人 in:name,description stars:>100 pushed:>2026-10-03",
+    "sort": "stars",
+    "query_breadth": 50,
+    "position": 48
+   }
+  },
+  {
    "repo": "alchaincyf/mrbeast-skill",
    "url": "https://github.com/alchaincyf/mrbeast-skill",
    "first_seen": "2026-08-18",
@@ -122824,7 +123250,7 @@
    }
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "status_enum": [
   "pending",
   "debated",
