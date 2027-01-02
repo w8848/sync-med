@@ -4385,6 +4385,42 @@
    }
   },
   {
+   "repo": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 100054,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2027-01-02",
+   "created_at": "2023-02-09",
+   "stars_per_day_lifetime": 70.31,
+   "topics": [
+    "amd",
+    "blackwell",
+    "cuda",
+    "deepseek",
+    "deepseek-v3",
+    "gpt",
+    "gpt-oss",
+    "inference",
+    "kimi",
+    "llama",
+    "llm",
+    "llm-serving"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "stars:>100000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 27
+   }
+  },
+  {
    "repo": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "first_seen": "2026-10-21",
@@ -7327,6 +7363,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 0
+   }
+  },
+  {
+   "repo": "babysor/UniThroat",
+   "url": "https://github.com/babysor/UniThroat",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 36852,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2027-01-01",
+   "created_at": "2021-08-07",
+   "stars_per_day_lifetime": 18.67,
+   "topics": [
+    "audio",
+    "beatbox",
+    "bioacoustics",
+    "browser",
+    "dsp",
+    "fdtd",
+    "mcp-server",
+    "offline",
+    "openai-compatible",
+    "physical-ai",
+    "physics-simulation",
+    "rust"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp-server stars:>1000 pushed:>2026-12-03",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 14
    }
   },
   {
@@ -20968,6 +21040,42 @@
    }
   },
   {
+   "repo": "OpenSelena/libreget",
+   "url": "https://github.com/OpenSelena/libreget",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 8392,
+   "license": "GPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Rust",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-07-08",
+   "stars_per_day_lifetime": 47.15,
+   "topics": [
+    "downloadmanager",
+    "gui",
+    "hacktoberfest",
+    "homebrew",
+    "lightweight",
+    "linux",
+    "linux-distribution",
+    "local-first",
+    "macos",
+    "macos-package",
+    "media-toolbox",
+    "open-source"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "auto publish douyin xiaohongshu in:name,description,readme stars:>100",
+    "sort": "stars",
+    "query_breadth": 75,
+    "position": 14
+   }
+  },
+  {
    "repo": "frenck/awesome-home-assistant",
    "url": "https://github.com/frenck/awesome-home-assistant",
    "first_seen": "2026-08-22",
@@ -28922,6 +29030,42 @@
     "sort": "stars",
     "query_breadth": 100,
     "position": 64
+   }
+  },
+  {
+   "repo": "WuKongIM/WuKongIM",
+   "url": "https://github.com/WuKongIM/WuKongIM",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 5078,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2027-01-02",
+   "created_at": "2023-05-09",
+   "stars_per_day_lifetime": 3.81,
+   "topics": [
+    "agent",
+    "ai-agents",
+    "chat",
+    "chat-sdk",
+    "distributed-systems",
+    "golang",
+    "im",
+    "instant-messaging",
+    "llm-streaming",
+    "mcp",
+    "message",
+    "messaging"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 3
    }
   },
   {
@@ -49648,6 +49792,42 @@
    }
   },
   {
+   "repo": "axoviq-ai/synthadoc",
+   "url": "https://github.com/axoviq-ai/synthadoc",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 2377,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-04-11",
+   "stars_per_day_lifetime": 8.94,
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "cli-tool",
+    "domain-adaptation",
+    "enterprise",
+    "enterprise-solutions",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm-wiki",
+    "local-llm",
+    "mcp",
+    "notebooklm-alternative"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 68
+   }
+  },
+  {
    "repo": "theJayTea/WritingTools",
    "url": "https://github.com/theJayTea/WritingTools",
    "first_seen": "2026-07-26",
@@ -51569,6 +51749,37 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 48
+   }
+  },
+  {
+   "repo": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 2250,
+   "license": "MIT",
+   "license_family": "permissive",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-12-29",
+   "stars_per_day_lifetime": 562.5,
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor",
+    "webassembly",
+    "webgpu"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 22
    }
   },
   {
@@ -58842,6 +59053,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 97
+   }
+  },
+  {
+   "repo": "gogoymh/ontology-anything",
+   "url": "https://github.com/gogoymh/ontology-anything",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 2004,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-12-06",
+   "stars_per_day_lifetime": 74.22,
+   "topics": [
+    "ai-agents",
+    "entity-extraction",
+    "grpc",
+    "information-extraction",
+    "json-ld",
+    "knowledge-graph",
+    "llm",
+    "mcp",
+    "multimodal",
+    "ontology",
+    "rag",
+    "rust"
+   ],
+   "found_by": {
+    "dimension": "stock",
+    "query": "topic:mcp stars:>2000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 27
    }
   },
   {
@@ -66850,6 +67097,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 79
+   }
+  },
+  {
+   "repo": "gotempsh/temps",
+   "url": "https://github.com/gotempsh/temps",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 1242,
+   "license": "Apache-2.0",
+   "license_family": "permissive",
+   "lang": "Rust",
+   "pushed_at": "2027-01-02",
+   "created_at": "2025-10-21",
+   "stars_per_day_lifetime": 2.84,
+   "topics": [
+    "ai-agents",
+    "ai-gateway",
+    "analytics",
+    "ci-cd",
+    "claude-code",
+    "coolify-alternative",
+    "deployment-platform",
+    "devops",
+    "docker",
+    "error-tracking",
+    "monitoring",
+    "open-source"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "mcp server in:name,description stars:>1000 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 48
    }
   },
   {
@@ -76253,6 +76536,42 @@
    }
   },
   {
+   "repo": "gangz1o/glash",
+   "url": "https://github.com/gangz1o/glash",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 787,
+   "license": "NONE",
+   "license_family": "none",
+   "lang": "Go",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-01-21",
+   "stars_per_day_lifetime": 2.27,
+   "topics": [
+    "android",
+    "antigravity",
+    "asus",
+    "chatgpt",
+    "clash",
+    "claude",
+    "docker",
+    "gemini",
+    "glash",
+    "linux",
+    "luci",
+    "macos"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "智能体 in:name,description stars:>200",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 91
+   }
+  },
+  {
    "repo": "yllhwa/RSSWorker",
    "url": "https://github.com/yllhwa/RSSWorker",
    "first_seen": "2026-07-27",
@@ -78121,6 +78440,28 @@
    }
   },
   {
+   "repo": "winkxiaoxing/WinkNovel",
+   "url": "https://github.com/winkxiaoxing/WinkNovel",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 671,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2026-12-25",
+   "created_at": "2026-07-20",
+   "stars_per_day_lifetime": 4.04,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "智能体 in:name,description stars:>200",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 99
+   }
+  },
+  {
    "repo": "wujunwei928/parse-video-py",
    "url": "https://github.com/wujunwei928/parse-video-py",
    "first_seen": "2026-08-03",
@@ -78180,6 +78521,42 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 49
+   }
+  },
+  {
+   "repo": "xuxiaoxiang0721-tech/javmem",
+   "url": "https://github.com/xuxiaoxiang0721-tech/javmem",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 670,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-11-20",
+   "stars_per_day_lifetime": 15.58,
+   "topics": [
+    "agent-memory",
+    "ai-memory",
+    "chinese-nlp",
+    "knowledge-graph",
+    "llm",
+    "local-first",
+    "long-term-memory",
+    "mcp",
+    "mcp-server",
+    "neo4j",
+    "python",
+    "sqlite"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "topic:chinese-nlp stars:>200 pushed:>2026-10-04",
+    "sort": "stars",
+    "query_breadth": 7,
+    "position": 6
    }
   },
   {
@@ -90157,6 +90534,28 @@
    }
   },
   {
+   "repo": "nuyoah-ai-works/kling45-anime-director",
+   "url": "https://github.com/nuyoah-ai-works/kling45-anime-director",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 386,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Python",
+   "pushed_at": "2027-01-01",
+   "created_at": "2026-12-25",
+   "stars_per_day_lifetime": 48.25,
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-10-04",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 81
+   }
+  },
+  {
    "repo": "apimodels/muse-video-prompts",
    "url": "https://github.com/apimodels/muse-video-prompts",
    "first_seen": "2026-12-02",
@@ -96484,6 +96883,37 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 57
+   }
+  },
+  {
+   "repo": "youywef/workbuddy-unbound",
+   "url": "https://github.com/youywef/workbuddy-unbound",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 297,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "JavaScript",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-12-27",
+   "stars_per_day_lifetime": 49.5,
+   "topics": [
+    "ai-agents",
+    "nodejs",
+    "prompt-engineering",
+    "prompt-override",
+    "windows",
+    "workbuddy",
+    "workbuddy-unbound"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "提示词 in:name,description stars:>200 pushed:>2026-10-04",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 97
    }
   },
   {
@@ -107346,6 +107776,37 @@
     "sort": "updated",
     "query_breadth": 100,
     "position": 58
+   }
+  },
+  {
+   "repo": "neuralinitiative/claude-dnd-skill",
+   "url": "https://github.com/neuralinitiative/claude-dnd-skill",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 207,
+   "license": "AGPL-3.0",
+   "license_family": "copyleft",
+   "lang": "Python",
+   "pushed_at": "2027-01-02",
+   "created_at": "2026-04-10",
+   "stars_per_day_lifetime": 0.78,
+   "topics": [
+    "claude-code",
+    "claude-skill",
+    "dnd",
+    "dnd-5e",
+    "dungeon-master",
+    "tabletop-gaming",
+    "tabletop-rpg"
+   ],
+   "found_by": {
+    "dimension": "category",
+    "query": "skill in:name stars:>200 pushed:>2026-12-03",
+    "sort": "updated",
+    "query_breadth": 100,
+    "position": 14
    }
   },
   {
@@ -120514,6 +120975,42 @@
    }
   },
   {
+   "repo": "vorojar/VoiceSnap",
+   "url": "https://github.com/vorojar/VoiceSnap",
+   "first_seen": "2027-01-02",
+   "status": "pending",
+   "status_note": "",
+   "last_seen": "2027-01-02",
+   "stars": 94,
+   "license": "MIT",
+   "license_family": "permissive",
+   "lang": "Go",
+   "pushed_at": "2027-01-02",
+   "created_at": "2025-12-19",
+   "stars_per_day_lifetime": 0.25,
+   "topics": [
+    "chinese",
+    "dictation",
+    "hotwords",
+    "local-ai",
+    "offline",
+    "privacy",
+    "speech-recognition",
+    "speech-to-text",
+    "streaming-asr",
+    "tinyasr",
+    "typeless-alternative",
+    "voice-dictation"
+   ],
+   "found_by": {
+    "dimension": "chinese",
+    "query": "中医 in:name,description stars:>50",
+    "sort": "stars",
+    "query_breadth": 100,
+    "position": 82
+   }
+  },
+  {
    "repo": "Fangx-AI/geo-doctor",
    "url": "https://github.com/Fangx-AI/geo-doctor",
    "first_seen": "2026-10-19",
@@ -123250,7 +123747,7 @@
    }
   }
  ],
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "status_enum": [
   "pending",
   "debated",
